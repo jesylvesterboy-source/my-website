@@ -527,6 +527,24 @@
   footer a { color: var(--gold); text-decoration: none; }
   footer a:hover { text-decoration: underline; }
 
+  /* FOOTER CREDIT */
+  .footer-credit {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .footer-credit p { margin: 0; color: rgba(255,255,255,0.65); font-size: 0.8rem; }
+  .footer-contact {
+    display: flex; flex-wrap: wrap; justify-content: center;
+    gap: 0 1.5rem; margin-top: 0.25rem !important;
+  }
+  .footer-contact a {
+    display: inline-flex; align-items: center;
+    min-height: 44px; padding: 0 0.25rem; overflow-wrap: anywhere;
+  }
+  footer a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 2px; }
+  .contact-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
   /* RESPONSIVE */
   @media (max-width: 768px) {
     .nav-links { display: none; }
@@ -891,12 +909,20 @@
 <section id="contact" class="contact-bg">
   <div class="section-head center">
     <span class="section-label">Get In Touch</span>
-    <h2 class="section-title">Let's Work Together</h2>
-    <p class="section-sub">Reach out directly or book a free consultation to get started today.</p>
+    <h2 class="section-title">Contact &amp; Support</h2>
+    <p class="section-sub">Need help or have a question? Contact our support team for assistance, enquiries or feedback.</p>
   </div>
   <div class="contact-grid">
     <div>
       <div class="contact-links">
+        <a href="tel:+2348135980311" class="contact-link">
+          <div class="contact-link-icon">📞</div>
+          <div class="contact-link-text">
+            <div class="contact-link-label">Phone Support</div>
+            <div class="contact-link-value">+234 813 598 0311</div>
+          </div>
+          <span style="color:var(--gold); font-size:0.85rem;">→</span>
+        </a>
         <a href="https://wa.me/2348135980311?text=Hello%2C%20I'd%20like%20to%20discuss%20a%20project" target="_blank" class="contact-link">
           <div class="contact-link-icon">💬</div>
           <div class="contact-link-text">
@@ -969,6 +995,13 @@
     <a href="https://clean.eduxellence.org" target="_blank" style="color:rgba(255,255,255,0.4);">clean</a> ·
     <a href="https://results.eduxellence.org" target="_blank" style="color:rgba(255,255,255,0.4);">results</a>
   </p>
+  <div class="footer-credit">
+    <p>Designed and Developed by Eduxellence Solutions Bright Horizon Ltd.</p>
+    <p class="footer-contact">
+      <a href="tel:+2348135980311">Phone: +234 813 598 0311</a>
+      <a href="mailto:eduxellencesolutions@gmail.com">Email: eduxellencesolutions@gmail.com</a>
+    </p>
+  </div>
 </footer>
 
 <script>
