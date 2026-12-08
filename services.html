@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Services & Pricing — Eduxellence Tools</title>
+<title data-i18n="page_title">Services & Pricing — Eduxellence Tools</title>
 <meta name="description" content="Professional research, data analysis, teaching, content writing, digital marketing, and high-ticket sales services from Eduxellence.">
 <link rel="icon" type="image/x-icon" href="/Eduxellence.ico">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -24,144 +24,45 @@
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-  body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--cream);
-    color: var(--ink);
-    line-height: 1.7;
-    overflow-x: hidden;
-  }
-
-  /* NAV */
-  nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    background: rgba(253,250,244,0.96);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border);
-    padding: 0 5%;
-    display: flex; align-items: center; justify-content: space-between;
-    height: 68px;
-  }
-  .nav-logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.3rem; font-weight: 700;
-    color: var(--ink);
-    letter-spacing: -0.02em;
-  }
+  body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--ink); line-height: 1.7; overflow-x: hidden; }
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(253,250,244,0.96); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 5%; display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: var(--ink); letter-spacing: -0.02em; }
   .nav-logo span { color: var(--gold); }
   .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
-  .nav-links a {
-    font-size: 0.875rem; font-weight: 500;
-    color: var(--muted); text-decoration: none;
-    transition: color 0.2s;
-  }
+  .nav-links a { font-size: 0.875rem; font-weight: 500; color: var(--muted); text-decoration: none; transition: color 0.2s; }
   .nav-links a:hover { color: var(--gold); }
   .nav-links a.active { color: var(--gold); font-weight: 600; }
-  .nav-cta {
-    background: var(--gold); color: var(--white);
-    padding: 0.5rem 1.25rem; border-radius: 4px;
-    font-size: 0.875rem; font-weight: 600;
-    text-decoration: none; transition: background 0.2s;
-    white-space: nowrap;
-  }
+  .nav-cta { background: var(--gold); color: var(--white); padding: 0.5rem 1.25rem; border-radius: 4px; font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: background 0.2s; white-space: nowrap; }
   .nav-cta:hover { background: var(--gold-dark); }
+  .lang-select { background: var(--white); color: var(--ink); border: 1px solid var(--border); border-radius: 4px; padding: 0.4rem 0.6rem; font-size: 0.78rem; font-family: 'DM Sans', sans-serif; cursor: pointer; margin-left: 1rem; }
   .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
   .hamburger span { width: 24px; height: 2px; background: var(--ink); transition: all 0.3s; }
-
-  /* PAGE HEADER */
-  .page-hero {
-    background: linear-gradient(160deg, #0D0D0D 0%, #1A1508 60%, #2A1F08 100%);
-    padding: 120px 5% 60px;
-    text-align: center;
-    position: relative;
-  }
-  .page-hero::before {
-    content: '';
-    position: absolute; inset: 0;
-    background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(200,150,12,0.12) 0%, transparent 70%);
-    pointer-events: none;
-  }
-  .page-hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(2.5rem, 5vw, 3.5rem);
-    font-weight: 700; color: var(--white);
-    line-height: 1.15; margin-bottom: 1rem;
-    position: relative;
-  }
+  .page-hero { background: linear-gradient(160deg, #0D0D0D 0%, #1A1508 60%, #2A1F08 100%); padding: 120px 5% 60px; text-align: center; position: relative; }
+  .page-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(200,150,12,0.12) 0%, transparent 70%); pointer-events: none; }
+  .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 700; color: var(--white); line-height: 1.15; margin-bottom: 1rem; position: relative; }
   .page-hero h1 em { color: var(--gold); font-style: normal; }
-  .page-hero p {
-    font-size: 1.1rem; color: rgba(255,255,255,0.65);
-    max-width: 560px; margin: 0 auto;
-    font-weight: 300;
-    position: relative;
-  }
-  .page-hero .breadcrumb {
-    display: inline-block;
-    font-size: 0.75rem;
-    color: rgba(255,255,255,0.4);
-    margin-bottom: 1.5rem;
-    position: relative;
-  }
-  .page-hero .breadcrumb a {
-    color: var(--gold);
-    text-decoration: none;
-  }
+  .page-hero p { font-size: 1.1rem; color: rgba(255,255,255,0.65); max-width: 560px; margin: 0 auto; font-weight: 300; position: relative; }
+  .page-hero .breadcrumb { display: inline-block; font-size: 0.75rem; color: rgba(255,255,255,0.4); margin-bottom: 1.5rem; position: relative; }
+  .page-hero .breadcrumb a { color: var(--gold); text-decoration: none; }
   .page-hero .breadcrumb a:hover { text-decoration: underline; }
-
-  /* SECTIONS */
   section { padding: 90px 5%; }
-  .section-label {
-    font-size: 0.7rem; font-weight: 600; letter-spacing: 0.15em;
-    text-transform: uppercase; color: var(--gold);
-    margin-bottom: 0.75rem; display: block;
-  }
-  .section-title {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
-    font-weight: 700; color: var(--ink);
-    line-height: 1.2; margin-bottom: 1rem;
-  }
-  .section-sub {
-    font-size: 1rem; color: var(--muted);
-    max-width: 560px; font-weight: 300;
-  }
+  .section-label { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; display: block; }
+  .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 700; color: var(--ink); line-height: 1.2; margin-bottom: 1rem; }
+  .section-sub { font-size: 1rem; color: var(--muted); max-width: 560px; font-weight: 300; }
   .section-head { margin-bottom: 3.5rem; }
   .center { text-align: center; }
   .center .section-sub { margin: 0 auto; }
-
   .services-bg { background: var(--white); }
   .pillar { margin-bottom: 4rem; }
-  .pillar-header {
-    display: flex; align-items: center; gap: 1rem;
-    margin-bottom: 1.5rem; padding-bottom: 1rem;
-    border-bottom: 1px solid var(--border);
-  }
-  .pillar-icon {
-    width: 44px; height: 44px; border-radius: 6px;
-    background: var(--gold-light); display: flex;
-    align-items: center; justify-content: center;
-    font-size: 1.25rem;
-  }
+  .pillar-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
+  .pillar-icon { width: 44px; height: 44px; border-radius: 6px; background: var(--gold-light); display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
   .pillar-title { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; }
   .pillar-sub { font-size: 0.875rem; color: var(--muted); }
-  .tier-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 1.25rem;
-  }
-  .tier-card {
-    border: 1px solid var(--border); border-radius: 8px;
-    overflow: hidden; transition: box-shadow 0.2s;
-    background: var(--card-bg);
-  }
+  .tier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+  .tier-card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; transition: box-shadow 0.2s; background: var(--card-bg); }
   .tier-card:hover { box-shadow: var(--shadow); }
-  .tier-card.featured {
-    border-color: var(--gold); border-width: 2px;
-  }
-  .tier-head {
-    padding: 1.25rem 1.5rem;
-    background: var(--cream-dark);
-    display: flex; justify-content: space-between; align-items: flex-start;
-  }
+  .tier-card.featured { border-color: var(--gold); border-width: 2px; }
+  .tier-head { padding: 1.25rem 1.5rem; background: var(--cream-dark); display: flex; justify-content: space-between; align-items: flex-start; }
   .tier-card.featured .tier-head { background: var(--gold-light); }
   .tier-name { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.25rem; }
   .tier-label { font-size: 1.05rem; font-weight: 600; color: var(--ink); }
@@ -169,72 +70,25 @@
   .tier-price span { font-size: 0.8rem; font-weight: 400; font-family: 'DM Sans', sans-serif; color: var(--muted); }
   .tier-body { padding: 1.25rem 1.5rem; }
   .tier-body ul { list-style: none; margin-bottom: 1.25rem; }
-  .tier-body ul li {
-    font-size: 0.875rem; color: var(--ink-soft);
-    padding: 0.3rem 0;
-    display: flex; align-items: flex-start; gap: 0.6rem;
-  }
+  .tier-body ul li { font-size: 0.875rem; color: var(--ink-soft); padding: 0.3rem 0; display: flex; align-items: flex-start; gap: 0.6rem; }
   .tier-body ul li::before { content: '✓'; color: var(--gold); font-weight: 700; flex-shrink: 0; margin-top: 0.05rem; }
-  .tier-btn {
-    display: block; text-align: center;
-    background: var(--ink); color: var(--white);
-    padding: 0.65rem 1rem; border-radius: 4px;
-    font-size: 0.85rem; font-weight: 600;
-    text-decoration: none; transition: background 0.2s;
-  }
+  .tier-btn { display: block; text-align: center; background: var(--ink); color: var(--white); padding: 0.65rem 1rem; border-radius: 4px; font-size: 0.85rem; font-weight: 600; text-decoration: none; transition: background 0.2s; }
   .tier-card.featured .tier-btn { background: var(--gold); color: var(--ink); }
   .tier-btn:hover { background: var(--gold); color: var(--ink); }
-  .featured-badge {
-    background: var(--gold); color: var(--ink);
-    font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em;
-    text-transform: uppercase; padding: 0.2rem 0.5rem; border-radius: 2px;
-    margin-bottom: 0.5rem; display: inline-block;
-  }
-
-  /* CTA */
-  .cta-section {
-    background: var(--ink); color: var(--white);
-    text-align: center; padding: 4rem 5%;
-  }
-  .cta-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(1.8rem, 3vw, 2.5rem);
-    font-weight: 700; color: var(--white);
-    margin-bottom: 1rem;
-  }
+  .featured-badge { background: var(--gold); color: var(--ink); font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.2rem 0.5rem; border-radius: 2px; margin-bottom: 0.5rem; display: inline-block; }
+  .cta-section { background: var(--ink); color: var(--white); text-align: center; padding: 4rem 5%; }
+  .cta-section h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 700; color: var(--white); margin-bottom: 1rem; }
   .cta-section p { font-size: 1rem; color: rgba(255,255,255,0.55); max-width: 500px; margin: 0 auto 1.5rem; }
-  .cta-btn {
-    display: inline-block;
-    background: var(--gold); color: var(--ink);
-    padding: 0.875rem 2.5rem; border-radius: 4px;
-    font-size: 0.9rem; font-weight: 600;
-    text-decoration: none; transition: background 0.2s;
-  }
+  .cta-btn { display: inline-block; background: var(--gold); color: var(--ink); padding: 0.875rem 2.5rem; border-radius: 4px; font-size: 0.9rem; font-weight: 600; text-decoration: none; transition: background 0.2s; }
   .cta-btn:hover { background: #E8A90E; }
-
-  /* QUICK LINKS */
-  .quick-links {
-    display: flex; justify-content: center; gap: 2rem;
-    flex-wrap: wrap; margin-top: 1.5rem;
-  }
-  .quick-links a {
-    font-size: 0.8rem; color: var(--muted);
-    text-decoration: none; transition: color 0.2s;
-  }
+  .quick-links { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 1.5rem; }
+  .quick-links a { font-size: 0.8rem; color: var(--muted); text-decoration: none; transition: color 0.2s; }
   .quick-links a:hover { color: var(--gold); }
   .quick-links a span { color: var(--gold); margin-right: 0.3rem; }
-
-  /* FOOTER */
-  footer {
-    background: #080808; color: rgba(255,255,255,0.4);
-    padding: 2rem 5%; text-align: center;
-    font-size: 0.8rem; border-top: 1px solid rgba(200,150,12,0.15);
-  }
+  footer { background: #080808; color: rgba(255,255,255,0.4); padding: 2rem 5%; text-align: center; font-size: 0.8rem; border-top: 1px solid rgba(200,150,12,0.15); }
   footer strong { color: var(--gold); }
   footer a { color: var(--gold); text-decoration: none; }
   footer a:hover { text-decoration: underline; }
-
-  /* RESPONSIVE */
   @media (max-width: 768px) {
     .nav-links { display: none; }
     .hamburger { display: flex; }
@@ -246,149 +100,152 @@
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <div class="nav-logo">Eduxellence <span>Tools</span></div>
   <ul class="nav-links">
-    <li><a href="/">Home</a></li>
-    <li><a href="/services.html" class="active">Services</a></li>
-    <li><a href="https://experts.eduxellence.org" target="_blank">Experts</a></li>
-    <li><a href="https://stats.eduxellence.org" target="_blank">Stats</a></li>
-    <li><a href="https://clean.eduxellence.org" target="_blank">Clean</a></li>
-    <li><a href="https://results.eduxellence.org" target="_blank">Results</a></li>
+    <li><a href="/" data-i18n="nav_home">Home</a></li>
+    <li><a href="/services.html" class="active" data-i18n="nav_services">Services</a></li>
+    <li><a href="https://experts.eduxellence.org" target="_blank" data-i18n="nav_experts">Experts</a></li>
+    <li><a href="https://stats.eduxellence.org" target="_blank" data-i18n="nav_stats">Stats</a></li>
+    <li><a href="https://clean.eduxellence.org" target="_blank" data-i18n="nav_clean">Clean</a></li>
+    <li><a href="https://results.eduxellence.org" target="_blank" data-i18n="nav_results">Results</a></li>
   </ul>
-  <a href="https://wa.me/2348135980311?text=Hello%2C%20I'd%20like%20to%20book%20a%20free%20consultation" target="_blank" class="nav-cta">Free Consultation</a>
+  <div style="display:flex;align-items:center;gap:.5rem">
+    <a href="https://wa.me/2348135980311?text=Hello%2C%20I'd%20like%20to%20book%20a%20free%20consultation" target="_blank" class="nav-cta" data-i18n="nav_cta">Free Consultation</a>
+    <select id="lang-switcher" class="lang-select" onchange="setSiteLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="fr">Français</option>
+      <option value="es">Español</option>
+    </select>
+  </div>
   <div class="hamburger" onclick="this.classList.toggle('open')">
     <span></span><span></span><span></span>
   </div>
 </nav>
 
-<!-- PAGE HEADER -->
 <div class="page-hero">
   <div style="position:relative;z-index:1;">
     <div class="breadcrumb">
-      <a href="/">Home</a> / Services &amp; Pricing
+      <a href="/" data-i18n="crumb_home">Home</a> / <span data-i18n="crumb_services">Services &amp; Pricing</span>
     </div>
-    <h1>Services & <em>Pricing</em></h1>
-    <p>Tiered packages so every client — student, researcher, NGO, or business — finds the right fit.</p>
+    <h1><span data-i18n="hero_title_1">Services &</span> <em data-i18n="hero_title_2">Pricing</em></h1>
+    <p data-i18n="hero_sub">Tiered packages so every client — student, researcher, NGO, or business — finds the right fit.</p>
   </div>
 </div>
 
-<!-- QUICK NAV LINKS -->
 <div style="padding: 1.5rem 5%; background: var(--cream-dark); border-bottom: 1px solid var(--border);">
   <div class="quick-links">
-    <a href="#research"><span>📚</span> Research & Academic</a>
-    <a href="#data"><span>📊</span> Data Analysis & Stats</a>
-    <a href="#teaching"><span>🎓</span> Teaching & Tutoring</a>
-    <a href="#content"><span>✍️</span> Content Writing</a>
-    <a href="#marketing"><span>📱</span> Digital Marketing</a>
-    <a href="#sales"><span>💼</span> High-Ticket Sales</a>
+    <a href="#research"><span>📚</span> <span data-i18n="quick_research">Research & Academic</span></a>
+    <a href="#data"><span>📊</span> <span data-i18n="quick_data">Data Analysis & Stats</span></a>
+    <a href="#teaching"><span>🎓</span> <span data-i18n="quick_teaching">Teaching & Tutoring</span></a>
+    <a href="#content"><span>✍️</span> <span data-i18n="quick_content">Content Writing</span></a>
+    <a href="#marketing"><span>📱</span> <span data-i18n="quick_marketing">Digital Marketing</span></a>
+    <a href="#sales"><span>💼</span> <span data-i18n="quick_sales">High-Ticket Sales</span></a>
   </div>
 </div>
 
-<!-- SERVICES -->
 <section id="services" class="services-bg">
   <div class="section-head center">
-    <span class="section-label">What We Offer</span>
-    <h2 class="section-title">Our Service Pillars</h2>
-    <p class="section-sub">Six pillars of expertise, each with flexible tiers to match your scope and budget.</p>
+    <span class="section-label" data-i18n="services_label">What We Offer</span>
+    <h2 class="section-title" data-i18n="services_title">Our Service Pillars</h2>
+    <p class="section-sub" data-i18n="services_sub">Six pillars of expertise, each with flexible tiers to match your scope and budget.</p>
   </div>
 
-  <!-- PILLAR 1 -->
+  <!-- PILLAR 1: RESEARCH -->
   <div class="pillar" id="research">
     <div class="pillar-header">
       <div class="pillar-icon">📚</div>
       <div>
-        <div class="pillar-title">Research & Academic Services</div>
-        <div class="pillar-sub">From undergraduate support to full research consultation</div>
+        <div class="pillar-title" data-i18n="p1_title">Research & Academic Services</div>
+        <div class="pillar-sub" data-i18n="p1_sub">From undergraduate support to full research consultation</div>
       </div>
     </div>
     <div class="tier-grid">
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Starter</div>
-            <div class="tier-label">Proofreading & Formatting</div>
+            <div class="tier-name" data-i18n="tier_starter">Starter</div>
+            <div class="tier-label" data-i18n="p1_t1_label">Proofreading & Formatting</div>
           </div>
           <div class="tier-price">$50</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Research proofreading (up to 5,000 words)</li>
-            <li>Academic formatting (APA, MLA, Harvard, Chicago)</li>
-            <li>Citation cleanup & reference verification</li>
-            <li>1 revision round</li>
+            <li data-i18n="p1_t1_f1">Research proofreading (up to 5,000 words)</li>
+            <li data-i18n="p1_t1_f2">Academic formatting (APA, MLA, Harvard, Chicago)</li>
+            <li data-i18n="p1_t1_f3">Citation cleanup & reference verification</li>
+            <li data-i18n="p1_t1_f4">1 revision round</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Research%20Starter%20package%20($50)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Research%20Starter%20package%20($50)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card featured">
         <div class="tier-head">
           <div>
-            <div class="featured-badge">Most Popular</div>
-            <div class="tier-name">Standard</div>
-            <div class="tier-label">Literature Review & Editing</div>
+            <div class="featured-badge" data-i18n="badge_popular">Most Popular</div>
+            <div class="tier-name" data-i18n="tier_standard">Standard</div>
+            <div class="tier-label" data-i18n="p1_t2_label">Literature Review & Editing</div>
           </div>
           <div class="tier-price">$150</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Literature review (up to 30 sources)</li>
-            <li>Research editing & proofreading</li>
-            <li>Questionnaire / survey design</li>
-            <li>Academic formatting + citation management</li>
-            <li>2 revision rounds</li>
+            <li data-i18n="p1_t2_f1">Literature review (up to 30 sources)</li>
+            <li data-i18n="p1_t2_f2">Research editing & proofreading</li>
+            <li data-i18n="p1_t2_f3">Questionnaire / survey design</li>
+            <li data-i18n="p1_t2_f4">Academic formatting + citation management</li>
+            <li data-i18n="p1_t2_f5">2 revision rounds</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Research%20Standard%20package%20($150)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Research%20Standard%20package%20($150)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Premium</div>
-            <div class="tier-label">Thesis & Dissertation Support</div>
+            <div class="tier-name" data-i18n="tier_premium">Premium</div>
+            <div class="tier-label" data-i18n="p1_t3_label">Thesis & Dissertation Support</div>
           </div>
-          <div class="tier-price">$300<span>/chapter</span></div>
+          <div class="tier-price">$300<span data-i18n="per_chapter">/chapter</span></div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Chapter-by-chapter thesis support</li>
-            <li>Research proposal writing</li>
-            <li>Methodology guidance & design</li>
-            <li>Data collection planning</li>
-            <li>Unlimited revisions</li>
+            <li data-i18n="p1_t3_f1">Chapter-by-chapter thesis support</li>
+            <li data-i18n="p1_t3_f2">Research proposal writing</li>
+            <li data-i18n="p1_t3_f3">Methodology guidance & design</li>
+            <li data-i18n="p1_t3_f4">Data collection planning</li>
+            <li data-i18n="p1_t3_f5">Unlimited revisions</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Thesis%20Support%20package%20($300)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Thesis%20Support%20package%20($300)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Elite</div>
-            <div class="tier-label">Academic Research Consulting</div>
+            <div class="tier-name" data-i18n="tier_elite">Elite</div>
+            <div class="tier-label" data-i18n="p1_t4_label">Academic Research Consulting</div>
           </div>
           <div class="tier-price">$1,000<span>+</span></div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Full proposal-to-defense support</li>
-            <li>Systematic review support</li>
-            <li>Research publication preparation</li>
-            <li>Grant research assistance</li>
-            <li>Dedicated weekly check-ins</li>
+            <li data-i18n="p1_t4_f1">Full proposal-to-defense support</li>
+            <li data-i18n="p1_t4_f2">Systematic review support</li>
+            <li data-i18n="p1_t4_f3">Research publication preparation</li>
+            <li data-i18n="p1_t4_f4">Grant research assistance</li>
+            <li data-i18n="p1_t4_f5">Dedicated weekly check-ins</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Academic%20Research%20Consulting%20($1000+)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Academic%20Research%20Consulting%20($1000+)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- PILLAR 2 -->
+  <!-- PILLAR 2: DATA -->
   <div class="pillar" id="data">
     <div class="pillar-header">
       <div class="pillar-icon">📊</div>
       <div>
-        <div class="pillar-title">Data Analysis & Statistics</div>
+        <div class="pillar-title" data-i18n="p2_title">Data Analysis & Statistics</div>
         <div class="pillar-sub">SPSS · EViews · Excel · R · Python</div>
       </div>
     </div>
@@ -396,378 +253,374 @@
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Basic</div>
-            <div class="tier-label">Data Cleaning & Entry</div>
+            <div class="tier-name" data-i18n="tier_basic">Basic</div>
+            <div class="tier-label" data-i18n="p2_t1_label">Data Cleaning & Entry</div>
           </div>
           <div class="tier-price">$50</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Data entry & coding</li>
-            <li>Data cleaning & validation</li>
-            <li>Descriptive statistics</li>
-            <li>Excel / SPSS ready datasets</li>
+            <li data-i18n="p2_t1_f1">Data entry & coding</li>
+            <li data-i18n="p2_t1_f2">Data cleaning & validation</li>
+            <li data-i18n="p2_t1_f3">Descriptive statistics</li>
+            <li data-i18n="p2_t1_f4">Excel / SPSS ready datasets</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Data%20Cleaning%20Basic%20($50)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Data%20Cleaning%20Basic%20($50)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card featured">
         <div class="tier-head">
           <div>
-            <div class="featured-badge">Best Value</div>
-            <div class="tier-name">Standard</div>
-            <div class="tier-label">Statistical Analysis</div>
+            <div class="featured-badge" data-i18n="badge_value">Best Value</div>
+            <div class="tier-name" data-i18n="tier_standard">Standard</div>
+            <div class="tier-label" data-i18n="p2_t2_label">Statistical Analysis</div>
           </div>
           <div class="tier-price">$150</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>T-tests, ANOVA, Correlation</li>
-            <li>Regression analysis</li>
-            <li>Survey data analysis</li>
-            <li>Results interpretation</li>
-            <li>Statistical report writing</li>
+            <li data-i18n="p2_t2_f1">T-tests, ANOVA, Correlation</li>
+            <li data-i18n="p2_t2_f2">Regression analysis</li>
+            <li data-i18n="p2_t2_f3">Survey data analysis</li>
+            <li data-i18n="p2_t2_f4">Results interpretation</li>
+            <li data-i18n="p2_t2_f5">Statistical report writing</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Statistical%20Analysis%20Standard%20($150)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Statistical%20Analysis%20Standard%20($150)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Advanced</div>
-            <div class="tier-label">Econometric & Time Series</div>
+            <div class="tier-name" data-i18n="tier_advanced">Advanced</div>
+            <div class="tier-label" data-i18n="p2_t3_label">Econometric & Time Series</div>
           </div>
           <div class="tier-price">$300</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Econometric analysis (EViews)</li>
-            <li>Time series analysis</li>
-            <li>Agricultural data analysis</li>
-            <li>Data visualization & dashboards</li>
-            <li>PowerPoint data presentation</li>
+            <li data-i18n="p2_t3_f1">Econometric analysis (EViews)</li>
+            <li data-i18n="p2_t3_f2">Time series analysis</li>
+            <li data-i18n="p2_t3_f3">Agricultural data analysis</li>
+            <li data-i18n="p2_t3_f4">Data visualization & dashboards</li>
+            <li data-i18n="p2_t3_f5">PowerPoint data presentation</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Econometric%20Analysis%20($300)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Econometric%20Analysis%20($300)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Elite</div>
-            <div class="tier-label">Statistical Consulting</div>
+            <div class="tier-name" data-i18n="tier_elite">Elite</div>
+            <div class="tier-label" data-i18n="p2_t4_label">Statistical Consulting</div>
           </div>
           <div class="tier-price">$500<span>+</span></div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Full research data analysis</li>
-            <li>Monitoring & Evaluation support</li>
-            <li>Custom dashboard creation</li>
-            <li>NGO / business data reporting</li>
-            <li>Ongoing statistical consulting</li>
+            <li data-i18n="p2_t4_f1">Full research data analysis</li>
+            <li data-i18n="p2_t4_f2">Monitoring & Evaluation support</li>
+            <li data-i18n="p2_t4_f3">Custom dashboard creation</li>
+            <li data-i18n="p2_t4_f4">NGO / business data reporting</li>
+            <li data-i18n="p2_t4_f5">Ongoing statistical consulting</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Statistical%20Consulting%20($500+)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Statistical%20Consulting%20($500+)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- PILLAR 3 -->
+  <!-- PILLAR 3: TEACHING -->
   <div class="pillar" id="teaching">
     <div class="pillar-header">
       <div class="pillar-icon">🎓</div>
       <div>
-        <div class="pillar-title">Teaching & Tutoring</div>
-        <div class="pillar-sub">6+ years experience across English, Research, SPSS & more</div>
+        <div class="pillar-title" data-i18n="p3_title">Teaching & Tutoring</div>
+        <div class="pillar-sub" data-i18n="p3_sub">6+ years experience across English, Research, SPSS & more</div>
       </div>
     </div>
     <div class="tier-grid">
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Single Session</div>
-            <div class="tier-label">1-Hour Tutoring</div>
+            <div class="tier-name" data-i18n="p3_t1_name">Single Session</div>
+            <div class="tier-label" data-i18n="p3_t1_label">1-Hour Tutoring</div>
           </div>
-          <div class="tier-price">$20<span>/hr</span></div>
+          <div class="tier-price">$20<span data-i18n="per_hr">/hr</span></div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>English / TEFL tutoring</li>
-            <li>WAEC / NECO preparation</li>
-            <li>Statistics & SPSS basics</li>
-            <li>Academic writing coaching</li>
+            <li data-i18n="p3_t1_f1">English / TEFL tutoring</li>
+            <li data-i18n="p3_t1_f2">WAEC / NECO preparation</li>
+            <li data-i18n="p3_t1_f3">Statistics & SPSS basics</li>
+            <li data-i18n="p3_t1_f4">Academic writing coaching</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20a%20single%20tutoring%20session" target="_blank" class="tier-btn">Book Session →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20a%20single%20tutoring%20session" target="_blank" class="tier-btn" data-i18n="cta_book">Book Session →</a>
         </div>
       </div>
       <div class="tier-card featured">
         <div class="tier-head">
           <div>
-            <div class="featured-badge">Most Popular</div>
-            <div class="tier-name">Package</div>
-            <div class="tier-label">5-Session Bundle</div>
+            <div class="featured-badge" data-i18n="badge_popular">Most Popular</div>
+            <div class="tier-name" data-i18n="p3_t2_name">Package</div>
+            <div class="tier-label" data-i18n="p3_t2_label">5-Session Bundle</div>
           </div>
           <div class="tier-price">$100</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>5 one-hour sessions (save 20%)</li>
-            <li>Agric Economics / Research Methods</li>
-            <li>SPSS hands-on training</li>
-            <li>Session notes & study resources</li>
-            <li>Flexible scheduling</li>
+            <li data-i18n="p3_t2_f1">5 one-hour sessions (save 20%)</li>
+            <li data-i18n="p3_t2_f2">Agric Economics / Research Methods</li>
+            <li data-i18n="p3_t2_f3">SPSS hands-on training</li>
+            <li data-i18n="p3_t2_f4">Session notes & study resources</li>
+            <li data-i18n="p3_t2_f5">Flexible scheduling</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%205-Session%20Tutoring%20Bundle%20($100)" target="_blank" class="tier-btn">Book Bundle →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%205-Session%20Tutoring%20Bundle%20($100)" target="_blank" class="tier-btn" data-i18n="cta_book_bundle">Book Bundle →</a>
         </div>
       </div>
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Workshop</div>
-            <div class="tier-label">Research Training Workshop</div>
+            <div class="tier-name" data-i18n="p3_t3_name">Workshop</div>
+            <div class="tier-label" data-i18n="p3_t3_label">Research Training Workshop</div>
           </div>
           <div class="tier-price">$300</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Full-day or multi-session workshop</li>
-            <li>SPSS, Research Methodology or Academic Writing</li>
-            <li>Group or 1-on-1 format</li>
-            <li>Certificate of participation</li>
-            <li>Training materials included</li>
+            <li data-i18n="p3_t3_f1">Full-day or multi-session workshop</li>
+            <li data-i18n="p3_t3_f2">SPSS, Research Methodology or Academic Writing</li>
+            <li data-i18n="p3_t3_f3">Group or 1-on-1 format</li>
+            <li data-i18n="p3_t3_f4">Certificate of participation</li>
+            <li data-i18n="p3_t3_f5">Training materials included</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20a%20Research%20Training%20Workshop%20($300)" target="_blank" class="tier-btn">Book Workshop →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20a%20Research%20Training%20Workshop%20($300)" target="_blank" class="tier-btn" data-i18n="cta_book_workshop">Book Workshop →</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- PILLAR 4 -->
+  <!-- PILLAR 4: CONTENT -->
   <div class="pillar" id="content">
     <div class="pillar-header">
       <div class="pillar-icon">✍️</div>
       <div>
-        <div class="pillar-title">Content Writing & Creation</div>
-        <div class="pillar-sub">SEO articles, educational content, e-books & more</div>
+        <div class="pillar-title" data-i18n="p4_title">Content Writing & Creation</div>
+        <div class="pillar-sub" data-i18n="p4_sub">SEO articles, educational content, e-books & more</div>
       </div>
     </div>
     <div class="tier-grid">
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Basic</div>
-            <div class="tier-label">Blog & Social Content</div>
+            <div class="tier-name" data-i18n="tier_basic">Basic</div>
+            <div class="tier-label" data-i18n="p4_t1_label">Blog & Social Content</div>
           </div>
           <div class="tier-price">$50</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>2 blog posts (800–1,000 words each)</li>
-            <li>Social media content (1 week)</li>
-            <li>Newsletter writing</li>
-            <li>Basic SEO optimisation</li>
+            <li data-i18n="p4_t1_f1">2 blog posts (800–1,000 words each)</li>
+            <li data-i18n="p4_t1_f2">Social media content (1 week)</li>
+            <li data-i18n="p4_t1_f3">Newsletter writing</li>
+            <li data-i18n="p4_t1_f4">Basic SEO optimisation</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Content%20Basic%20package%20($50)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Content%20Basic%20package%20($50)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card featured">
         <div class="tier-head">
           <div>
-            <div class="featured-badge">Best Value</div>
-            <div class="tier-name">Standard</div>
-            <div class="tier-label">SEO Articles & Web Copy</div>
+            <div class="featured-badge" data-i18n="badge_value">Best Value</div>
+            <div class="tier-name" data-i18n="tier_standard">Standard</div>
+            <div class="tier-label" data-i18n="p4_t2_label">SEO Articles & Web Copy</div>
           </div>
           <div class="tier-price">$150</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>4 SEO-optimised articles (1,200+ words)</li>
-            <li>Website content (up to 5 pages)</li>
-            <li>Research-based articles</li>
-            <li>Script writing for videos</li>
-            <li>Study guides or course notes</li>
+            <li data-i18n="p4_t2_f1">4 SEO-optimised articles (1,200+ words)</li>
+            <li data-i18n="p4_t2_f2">Website content (up to 5 pages)</li>
+            <li data-i18n="p4_t2_f3">Research-based articles</li>
+            <li data-i18n="p4_t2_f4">Script writing for videos</li>
+            <li data-i18n="p4_t2_f5">Study guides or course notes</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Content%20Standard%20package%20($150)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20Content%20Standard%20package%20($150)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Premium</div>
-            <div class="tier-label">E-Book & Long-Form</div>
+            <div class="tier-name" data-i18n="tier_premium">Premium</div>
+            <div class="tier-label" data-i18n="p4_t3_label">E-Book & Long-Form</div>
           </div>
           <div class="tier-price">$300</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>E-book writing (up to 10,000 words)</li>
-            <li>Educational content packages</li>
-            <li>Full content strategy</li>
-            <li>Formatted, publication-ready output</li>
-            <li>2 revision rounds</li>
+            <li data-i18n="p4_t3_f1">E-book writing (up to 10,000 words)</li>
+            <li data-i18n="p4_t3_f2">Educational content packages</li>
+            <li data-i18n="p4_t3_f3">Full content strategy</li>
+            <li data-i18n="p4_t3_f4">Formatted, publication-ready output</li>
+            <li data-i18n="p4_t3_f5">2 revision rounds</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20E-Book%20Content%20package%20($300)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20the%20E-Book%20Content%20package%20($300)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- PILLAR 5 -->
+  <!-- PILLAR 5: MARKETING -->
   <div class="pillar" id="marketing">
     <div class="pillar-header">
       <div class="pillar-icon">📱</div>
       <div>
-        <div class="pillar-title">Digital Marketing</div>
-        <div class="pillar-sub">Growth strategy, social media management & copywriting</div>
+        <div class="pillar-title" data-i18n="p5_title">Digital Marketing</div>
+        <div class="pillar-sub" data-i18n="p5_sub">Growth strategy, social media management & copywriting</div>
       </div>
     </div>
     <div class="tier-grid">
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Starter</div>
-            <div class="tier-label">Social Media Setup</div>
+            <div class="tier-name" data-i18n="tier_starter">Starter</div>
+            <div class="tier-label" data-i18n="p5_t1_label">Social Media Setup</div>
           </div>
           <div class="tier-price">$100</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Facebook / WhatsApp marketing setup</li>
-            <li>Content calendar (1 month)</li>
-            <li>Basic Canva graphic designs (10)</li>
-            <li>Marketing copywriting</li>
+            <li data-i18n="p5_t1_f1">Facebook / WhatsApp marketing setup</li>
+            <li data-i18n="p5_t1_f2">Content calendar (1 month)</li>
+            <li data-i18n="p5_t1_f3">Basic Canva graphic designs (10)</li>
+            <li data-i18n="p5_t1_f4">Marketing copywriting</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Digital%20Marketing%20Starter%20($100)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Digital%20Marketing%20Starter%20($100)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card featured">
         <div class="tier-head">
           <div>
-            <div class="featured-badge">Most Popular</div>
-            <div class="tier-name">Growth</div>
-            <div class="tier-label">Monthly Management</div>
+            <div class="featured-badge" data-i18n="badge_popular">Most Popular</div>
+            <div class="tier-name" data-i18n="p5_t2_name">Growth</div>
+            <div class="tier-label" data-i18n="p5_t2_label">Monthly Management</div>
           </div>
-          <div class="tier-price">$300<span>/mo</span></div>
+          <div class="tier-price">$300<span data-i18n="per_mo">/mo</span></div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Full social media management</li>
-            <li>Community management</li>
-            <li>Email marketing campaigns</li>
-            <li>Lead generation strategy</li>
-            <li>Monthly performance report</li>
+            <li data-i18n="p5_t2_f1">Full social media management</li>
+            <li data-i18n="p5_t2_f2">Community management</li>
+            <li data-i18n="p5_t2_f3">Email marketing campaigns</li>
+            <li data-i18n="p5_t2_f4">Lead generation strategy</li>
+            <li data-i18n="p5_t2_f5">Monthly performance report</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Digital%20Marketing%20Growth%20($300/mo)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Digital%20Marketing%20Growth%20($300/mo)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Premium</div>
-            <div class="tier-label">Full Growth Strategy</div>
+            <div class="tier-name" data-i18n="tier_premium">Premium</div>
+            <div class="tier-label" data-i18n="p5_t3_label">Full Growth Strategy</div>
           </div>
-          <div class="tier-price">$500<span>/mo</span></div>
+          <div class="tier-price">$500<span data-i18n="per_mo">/mo</span></div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>All Growth package features</li>
-            <li>Paid ads strategy & support</li>
-            <li>Brand content production</li>
-            <li>Funnel copywriting</li>
-            <li>Weekly strategy calls</li>
+            <li data-i18n="p5_t3_f1">All Growth package features</li>
+            <li data-i18n="p5_t3_f2">Paid ads strategy & support</li>
+            <li data-i18n="p5_t3_f3">Brand content production</li>
+            <li data-i18n="p5_t3_f4">Funnel copywriting</li>
+            <li data-i18n="p5_t3_f5">Weekly strategy calls</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Digital%20Marketing%20Premium%20($500/mo)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Digital%20Marketing%20Premium%20($500/mo)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- PILLAR 6 -->
+  <!-- PILLAR 6: SALES -->
   <div class="pillar" id="sales">
     <div class="pillar-header">
       <div class="pillar-icon">💼</div>
       <div>
-        <div class="pillar-title">High-Ticket Sales & Lead Generation</div>
-        <div class="pillar-sub">Appointment setting, lead qualification & sales support</div>
+        <div class="pillar-title" data-i18n="p6_title">High-Ticket Sales & Lead Generation</div>
+        <div class="pillar-sub" data-i18n="p6_sub">Appointment setting, lead qualification & sales support</div>
       </div>
     </div>
     <div class="tier-grid">
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Starter</div>
-            <div class="tier-label">Lead Qualification</div>
+            <div class="tier-name" data-i18n="tier_starter">Starter</div>
+            <div class="tier-label" data-i18n="p6_t1_label">Lead Qualification</div>
           </div>
           <div class="tier-price">$300</div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Lead research & list building</li>
-            <li>Cold outreach & appointment setting</li>
-            <li>CRM data management</li>
-            <li>Basic lead qualification</li>
+            <li data-i18n="p6_t1_f1">Lead research & list building</li>
+            <li data-i18n="p6_t1_f2">Cold outreach & appointment setting</li>
+            <li data-i18n="p6_t1_f3">CRM data management</li>
+            <li data-i18n="p6_t1_f4">Basic lead qualification</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Lead%20Qualification%20($300)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Lead%20Qualification%20($300)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card featured">
         <div class="tier-head">
           <div>
-            <div class="featured-badge">Best Value</div>
-            <div class="tier-name">Growth</div>
-            <div class="tier-label">Sales Pipeline Management</div>
+            <div class="featured-badge" data-i18n="badge_value">Best Value</div>
+            <div class="tier-name" data-i18n="p6_t2_name">Growth</div>
+            <div class="tier-label" data-i18n="p6_t2_label">Sales Pipeline Management</div>
           </div>
-          <div class="tier-price">$600<span>/mo</span></div>
+          <div class="tier-price">$600<span data-i18n="per_mo">/mo</span></div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Full lead generation campaign</li>
-            <li>Appointment setting & follow-up</li>
-            <li>Sales pipeline management</li>
-            <li>Weekly performance reporting</li>
-            <li>CRM setup & optimisation</li>
+            <li data-i18n="p6_t2_f1">Full lead generation campaign</li>
+            <li data-i18n="p6_t2_f2">Appointment setting & follow-up</li>
+            <li data-i18n="p6_t2_f3">Sales pipeline management</li>
+            <li data-i18n="p6_t2_f4">Weekly performance reporting</li>
+            <li data-i18n="p6_t2_f5">CRM setup & optimisation</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Sales%20Pipeline%20Management%20($600/mo)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Sales%20Pipeline%20Management%20($600/mo)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
       <div class="tier-card">
         <div class="tier-head">
           <div>
-            <div class="tier-name">Elite</div>
-            <div class="tier-label">Full Sales Team Support</div>
+            <div class="tier-name" data-i18n="tier_elite">Elite</div>
+            <div class="tier-label" data-i18n="p6_t3_label">Full Sales Team Support</div>
           </div>
-          <div class="tier-price">$1,200<span>/mo</span></div>
+          <div class="tier-price">$1,200<span data-i18n="per_mo">/mo</span></div>
         </div>
         <div class="tier-body">
           <ul>
-            <li>Dedicated sales support team</li>
-            <li>Full outbound sales campaign</li>
-            <li>Sales scripts & training</li>
-            <li>Pipeline analytics & forecasting</li>
-            <li>Weekly strategy calls with leadership</li>
+            <li data-i18n="p6_t3_f1">Dedicated sales support team</li>
+            <li data-i18n="p6_t3_f2">Full outbound sales campaign</li>
+            <li data-i18n="p6_t3_f3">Sales scripts & training</li>
+            <li data-i18n="p6_t3_f4">Pipeline analytics & forecasting</li>
+            <li data-i18n="p6_t3_f5">Weekly strategy calls with leadership</li>
           </ul>
-          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Full%20Sales%20Team%20Support%20($1200/mo)" target="_blank" class="tier-btn">Get Started →</a>
+          <a href="https://wa.me/2348135980311?text=I'm%20interested%20in%20Full%20Sales%20Team%20Support%20($1200/mo)" target="_blank" class="tier-btn" data-i18n="cta_start">Get Started →</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CTA SECTION -->
 <section class="cta-section">
-  <h2>Not Sure Which Package Fits?</h2>
-  <p>Reach out for a free consultation — we&apos;ll help you choose the right tier for your needs and budget.</p>
-  <a href="https://wa.me/2348135980311?text=Hello%2C%20I%20need%20help%20choosing%20a%20package" target="_blank" class="cta-btn">Book a Free Consultation →</a>
+  <h2 data-i18n="cta_title">Not Sure Which Package Fits?</h2>
+  <p data-i18n="cta_sub">Reach out for a free consultation — we'll help you choose the right tier for your needs and budget.</p>
+  <a href="https://wa.me/2348135980311?text=Hello%2C%20I%20need%20help%20choosing%20a%20package" target="_blank" class="cta-btn" data-i18n="cta_btn">Book a Free Consultation →</a>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <p style="margin-bottom:0.5rem; font-family:'Playfair Display',serif; font-size:1rem; color:rgba(255,255,255,0.7);">
     Eduxellence <strong>Tools</strong>
   </p>
-  <p>© 2025 Eduxellence Solutions Bright Horizon. All rights reserved. &nbsp;·&nbsp; Abuja, Nigeria &nbsp;·&nbsp;
-    <a href="mailto:eduxellencesolutions@gmail.com">eduxellencesolutions@gmail.com</a>
-  </p>
+  <p data-i18n="footer_copyright">© 2025 Eduxellence Solutions Bright Horizon. All rights reserved. · Abuja, Nigeria · eduxellencesolutions@gmail.com</p>
   <p style="margin-top:0.5rem; font-size:0.75rem;">
     <a href="https://stats.eduxellence.org" target="_blank" style="color:rgba(255,255,255,0.4);">stats</a> ·
     <a href="https://experts.eduxellence.org" target="_blank" style="color:rgba(255,255,255,0.4);">experts</a> ·
@@ -777,30 +630,352 @@
 </footer>
 
 <script>
-  // Hamburger menu toggle
-  document.querySelector('.hamburger').addEventListener('click', function() {
-    this.classList.toggle('open');
-  });
+const translations = {
+  en: {
+    page_title: "Services & Pricing — Eduxellence Tools",
+    nav_home: "Home", nav_services: "Services", nav_experts: "Experts",
+    nav_stats: "Stats", nav_clean: "Clean", nav_results: "Results",
+    nav_cta: "Free Consultation",
+    crumb_home: "Home", crumb_services: "Services & Pricing",
+    hero_title_1: "Services &", hero_title_2: "Pricing",
+    hero_sub: "Tiered packages so every client — student, researcher, NGO, or business — finds the right fit.",
+    quick_research: "Research & Academic", quick_data: "Data Analysis & Stats",
+    quick_teaching: "Teaching & Tutoring", quick_content: "Content Writing",
+    quick_marketing: "Digital Marketing", quick_sales: "High-Ticket Sales",
+    services_label: "What We Offer", services_title: "Our Service Pillars",
+    services_sub: "Six pillars of expertise, each with flexible tiers to match your scope and budget.",
+    tier_starter: "Starter", tier_basic: "Basic", tier_standard: "Standard",
+    tier_premium: "Premium", tier_advanced: "Advanced", tier_elite: "Elite",
+    badge_popular: "Most Popular", badge_value: "Best Value",
+    cta_start: "Get Started →", cta_book: "Book Session →",
+    cta_book_bundle: "Book Bundle →", cta_book_workshop: "Book Workshop →",
+    per_chapter: "/chapter", per_hr: "/hr", per_mo: "/mo",
+    p1_title: "Research & Academic Services", p1_sub: "From undergraduate support to full research consultation",
+    p1_t1_label: "Proofreading & Formatting", p1_t1_f1: "Research proofreading (up to 5,000 words)",
+    p1_t1_f2: "Academic formatting (APA, MLA, Harvard, Chicago)", p1_t1_f3: "Citation cleanup & reference verification",
+    p1_t1_f4: "1 revision round",
+    p1_t2_label: "Literature Review & Editing", p1_t2_f1: "Literature review (up to 30 sources)",
+    p1_t2_f2: "Research editing & proofreading", p1_t2_f3: "Questionnaire / survey design",
+    p1_t2_f4: "Academic formatting + citation management", p1_t2_f5: "2 revision rounds",
+    p1_t3_label: "Thesis & Dissertation Support", p1_t3_f1: "Chapter-by-chapter thesis support",
+    p1_t3_f2: "Research proposal writing", p1_t3_f3: "Methodology guidance & design",
+    p1_t3_f4: "Data collection planning", p1_t3_f5: "Unlimited revisions",
+    p1_t4_label: "Academic Research Consulting", p1_t4_f1: "Full proposal-to-defense support",
+    p1_t4_f2: "Systematic review support", p1_t4_f3: "Research publication preparation",
+    p1_t4_f4: "Grant research assistance", p1_t4_f5: "Dedicated weekly check-ins",
+    p2_title: "Data Analysis & Statistics",
+    p2_t1_label: "Data Cleaning & Entry", p2_t1_f1: "Data entry & coding",
+    p2_t1_f2: "Data cleaning & validation", p2_t1_f3: "Descriptive statistics",
+    p2_t1_f4: "Excel / SPSS ready datasets",
+    p2_t2_label: "Statistical Analysis", p2_t2_f1: "T-tests, ANOVA, Correlation",
+    p2_t2_f2: "Regression analysis", p2_t2_f3: "Survey data analysis",
+    p2_t2_f4: "Results interpretation", p2_t2_f5: "Statistical report writing",
+    p2_t3_label: "Econometric & Time Series", p2_t3_f1: "Econometric analysis (EViews)",
+    p2_t3_f2: "Time series analysis", p2_t3_f3: "Agricultural data analysis",
+    p2_t3_f4: "Data visualization & dashboards", p2_t3_f5: "PowerPoint data presentation",
+    p2_t4_label: "Statistical Consulting", p2_t4_f1: "Full research data analysis",
+    p2_t4_f2: "Monitoring & Evaluation support", p2_t4_f3: "Custom dashboard creation",
+    p2_t4_f4: "NGO / business data reporting", p2_t4_f5: "Ongoing statistical consulting",
+    p3_title: "Teaching & Tutoring", p3_sub: "6+ years experience across English, Research, SPSS & more",
+    p3_t1_name: "Single Session", p3_t1_label: "1-Hour Tutoring",
+    p3_t1_f1: "English / TEFL tutoring", p3_t1_f2: "WAEC / NECO preparation",
+    p3_t1_f3: "Statistics & SPSS basics", p3_t1_f4: "Academic writing coaching",
+    p3_t2_name: "Package", p3_t2_label: "5-Session Bundle",
+    p3_t2_f1: "5 one-hour sessions (save 20%)", p3_t2_f2: "Agric Economics / Research Methods",
+    p3_t2_f3: "SPSS hands-on training", p3_t2_f4: "Session notes & study resources",
+    p3_t2_f5: "Flexible scheduling",
+    p3_t3_name: "Workshop", p3_t3_label: "Research Training Workshop",
+    p3_t3_f1: "Full-day or multi-session workshop", p3_t3_f2: "SPSS, Research Methodology or Academic Writing",
+    p3_t3_f3: "Group or 1-on-1 format", p3_t3_f4: "Certificate of participation",
+    p3_t3_f5: "Training materials included",
+    p4_title: "Content Writing & Creation", p4_sub: "SEO articles, educational content, e-books & more",
+    p4_t1_label: "Blog & Social Content", p4_t1_f1: "2 blog posts (800–1,000 words each)",
+    p4_t1_f2: "Social media content (1 week)", p4_t1_f3: "Newsletter writing",
+    p4_t1_f4: "Basic SEO optimisation",
+    p4_t2_label: "SEO Articles & Web Copy", p4_t2_f1: "4 SEO-optimised articles (1,200+ words)",
+    p4_t2_f2: "Website content (up to 5 pages)", p4_t2_f3: "Research-based articles",
+    p4_t2_f4: "Script writing for videos", p4_t2_f5: "Study guides or course notes",
+    p4_t3_label: "E-Book & Long-Form", p4_t3_f1: "E-book writing (up to 10,000 words)",
+    p4_t3_f2: "Educational content packages", p4_t3_f3: "Full content strategy",
+    p4_t3_f4: "Formatted, publication-ready output", p4_t3_f5: "2 revision rounds",
+    p5_title: "Digital Marketing", p5_sub: "Growth strategy, social media management & copywriting",
+    p5_t1_label: "Social Media Setup", p5_t1_f1: "Facebook / WhatsApp marketing setup",
+    p5_t1_f2: "Content calendar (1 month)", p5_t1_f3: "Basic Canva graphic designs (10)",
+    p5_t1_f4: "Marketing copywriting",
+    p5_t2_name: "Growth", p5_t2_label: "Monthly Management",
+    p5_t2_f1: "Full social media management", p5_t2_f2: "Community management",
+    p5_t2_f3: "Email marketing campaigns", p5_t2_f4: "Lead generation strategy",
+    p5_t2_f5: "Monthly performance report",
+    p5_t3_label: "Full Growth Strategy", p5_t3_f1: "All Growth package features",
+    p5_t3_f2: "Paid ads strategy & support", p5_t3_f3: "Brand content production",
+    p5_t3_f4: "Funnel copywriting", p5_t3_f5: "Weekly strategy calls",
+    p6_title: "High-Ticket Sales & Lead Generation", p6_sub: "Appointment setting, lead qualification & sales support",
+    p6_t1_label: "Lead Qualification", p6_t1_f1: "Lead research & list building",
+    p6_t1_f2: "Cold outreach & appointment setting", p6_t1_f3: "CRM data management",
+    p6_t1_f4: "Basic lead qualification",
+    p6_t2_name: "Growth", p6_t2_label: "Sales Pipeline Management",
+    p6_t2_f1: "Full lead generation campaign", p6_t2_f2: "Appointment setting & follow-up",
+    p6_t2_f3: "Sales pipeline management", p6_t2_f4: "Weekly performance reporting",
+    p6_t2_f5: "CRM setup & optimisation",
+    p6_t3_label: "Full Sales Team Support", p6_t3_f1: "Dedicated sales support team",
+    p6_t3_f2: "Full outbound sales campaign", p6_t3_f3: "Sales scripts & training",
+    p6_t3_f4: "Pipeline analytics & forecasting", p6_t3_f5: "Weekly strategy calls with leadership",
+    cta_title: "Not Sure Which Package Fits?",
+    cta_sub: "Reach out for a free consultation — we'll help you choose the right tier for your needs and budget.",
+    cta_btn: "Book a Free Consultation →",
+    footer_copyright: "© 2025 Eduxellence Solutions Bright Horizon. All rights reserved. · Abuja, Nigeria · eduxellencesolutions@gmail.com"
+  },
+  fr: {
+    page_title: "Services et Tarifs — Eduxellence Tools",
+    nav_home: "Accueil", nav_services: "Services", nav_experts: "Experts",
+    nav_stats: "Stats", nav_clean: "Nettoyage", nav_results: "Résultats",
+    nav_cta: "Consultation Gratuite",
+    crumb_home: "Accueil", crumb_services: "Services et Tarifs",
+    hero_title_1: "Services et", hero_title_2: "Tarifs",
+    hero_sub: "Des forfaits à plusieurs niveaux pour que chaque client — étudiant, chercheur, ONG ou entreprise — trouve la formule adaptée.",
+    quick_research: "Recherche et Académique", quick_data: "Analyse de Données et Stats",
+    quick_teaching: "Enseignement et Tutorat", quick_content: "Rédaction de Contenu",
+    quick_marketing: "Marketing Digital", quick_sales: "Ventes à Forte Valeur",
+    services_label: "Ce Que Nous Offrons", services_title: "Nos Piliers de Services",
+    services_sub: "Six piliers d'expertise, chacun avec des niveaux flexibles adaptés à votre portée et votre budget.",
+    tier_starter: "Débutant", tier_basic: "Basique", tier_standard: "Standard",
+    tier_premium: "Premium", tier_advanced: "Avancé", tier_elite: "Élite",
+    badge_popular: "Le Plus Populaire", badge_value: "Meilleure Valeur",
+    cta_start: "Commencer →", cta_book: "Réserver une Session →",
+    cta_book_bundle: "Réserver le Pack →", cta_book_workshop: "Réserver l'Atelier →",
+    per_chapter: "/chapitre", per_hr: "/h", per_mo: "/mois",
+    p1_title: "Services de Recherche et Académiques", p1_sub: "Du soutien undergraduate à la consultation de recherche complète",
+    p1_t1_label: "Relecture et Mise en Forme", p1_t1_f1: "Relecture de recherche (jusqu'à 5 000 mots)",
+    p1_t1_f2: "Mise en forme académique (APA, MLA, Harvard, Chicago)", p1_t1_f3: "Nettoyage des citations et vérification des références",
+    p1_t1_f4: "1 cycle de révision",
+    p1_t2_label: "Revue de Littérature et Édition", p1_t2_f1: "Revue de littérature (jusqu'à 30 sources)",
+    p1_t2_f2: "Édition et relecture de recherche", p1_t2_f3: "Conception de questionnaire / enquête",
+    p1_t2_f4: "Mise en forme académique + gestion des citations", p1_t2_f5: "2 cycles de révision",
+    p1_t3_label: "Soutien de Thèse et Mémoire", p1_t3_f1: "Soutien de thèse chapitre par chapitre",
+    p1_t3_f2: "Rédaction de proposition de recherche", p1_t3_f3: "Conseils et conception méthodologique",
+    p1_t3_f4: "Planification de la collecte de données", p1_t3_f5: "Révisions illimitées",
+    p1_t4_label: "Consultation en Recherche Académique", p1_t4_f1: "Soutien complet de la proposition à la soutenance",
+    p1_t4_f2: "Soutien pour revue systématique", p1_t4_f3: "Préparation de publication de recherche",
+    p1_t4_f4: "Assistance pour recherche de subventions", p1_t4_f5: "Points hebdomadaires dédiés",
+    p2_title: "Analyse de Données et Statistiques",
+    p2_t1_label: "Nettoyage et Saisie de Données", p2_t1_f1: "Saisie et codage de données",
+    p2_t1_f2: "Nettoyage et validation de données", p2_t1_f3: "Statistiques descriptives",
+    p2_t1_f4: "Jeux de données prêts pour Excel / SPSS",
+    p2_t2_label: "Analyse Statistique", p2_t2_f1: "Tests T, ANOVA, Corrélation",
+    p2_t2_f2: "Analyse de régression", p2_t2_f3: "Analyse de données d'enquête",
+    p2_t2_f4: "Interprétation des résultats", p2_t2_f5: "Rédaction de rapport statistique",
+    p2_t3_label: "Économétrie et Séries Temporelles", p2_t3_f1: "Analyse économétrique (EViews)",
+    p2_t3_f2: "Analyse de séries temporelles", p2_t3_f3: "Analyse de données agricoles",
+    p2_t3_f4: "Visualisation de données et tableaux de bord", p2_t3_f5: "Présentation de données PowerPoint",
+    p2_t4_label: "Consultation Statistique", p2_t4_f1: "Analyse complète de données de recherche",
+    p2_t4_f2: "Soutien Suivi et Évaluation", p2_t4_f3: "Création de tableaux de bord personnalisés",
+    p2_t4_f4: "Rapports de données ONG / entreprise", p2_t4_f5: "Consultation statistique continue",
+    p3_title: "Enseignement et Tutorat", p3_sub: "6+ ans d'expérience en anglais, recherche, SPSS et plus",
+    p3_t1_name: "Séance Unique", p3_t1_label: "Tutorat d'1 Heure",
+    p3_t1_f1: "Tutorat d'anglais / TEFL", p3_t1_f2: "Préparation WAEC / NECO",
+    p3_t1_f3: "Bases de statistiques et SPSS", p3_t1_f4: "Coaching en rédaction académique",
+    p3_t2_name: "Pack", p3_t2_label: "Pack de 5 Séances",
+    p3_t2_f1: "5 séances d'une heure (économisez 20 %)", p3_t2_f2: "Économie agricole / Méthodes de recherche",
+    p3_t2_f3: "Formation pratique SPSS", p3_t2_f4: "Notes de séance et ressources d'étude",
+    p3_t2_f5: "Horaires flexibles",
+    p3_t3_name: "Atelier", p3_t3_label: "Atelier de Formation à la Recherche",
+    p3_t3_f1: "Atelier d'une journée ou multi-séances", p3_t3_f2: "SPSS, Méthodologie de Recherche ou Rédaction Académique",
+    p3_t3_f3: "Format groupe ou individuel", p3_t3_f4: "Certificat de participation",
+    p3_t3_f5: "Matériel de formation inclus",
+    p4_title: "Rédaction et Création de Contenu", p4_sub: "Articles SEO, contenu éducatif, e-books et plus",
+    p4_t1_label: "Blog et Contenu Social", p4_t1_f1: "2 articles de blog (800–1 000 mots chacun)",
+    p4_t1_f2: "Contenu pour réseaux sociaux (1 semaine)", p4_t1_f3: "Rédaction de newsletter",
+    p4_t1_f4: "Optimisation SEO de base",
+    p4_t2_label: "Articles SEO et Contenu Web", p4_t2_f1: "4 articles optimisés SEO (1 200+ mots)",
+    p4_t2_f2: "Contenu de site web (jusqu'à 5 pages)", p4_t2_f3: "Articles basés sur la recherche",
+    p4_t2_f4: "Écriture de scripts pour vidéos", p4_t2_f5: "Guides d'étude ou notes de cours",
+    p4_t3_label: "E-Book et Long Format", p4_t3_f1: "Rédaction d'e-book (jusqu'à 10 000 mots)",
+    p4_t3_f2: "Packs de contenu éducatif", p4_t3_f3: "Stratégie de contenu complète",
+    p4_t3_f4: "Sortie formatée prête à publier", p4_t3_f5: "2 cycles de révision",
+    p5_title: "Marketing Digital", p5_sub: "Stratégie de croissance, gestion des réseaux sociaux et copywriting",
+    p5_t1_label: "Mise en Place Réseaux Sociaux", p5_t1_f1: "Mise en place marketing Facebook / WhatsApp",
+    p5_t1_f2: "Calendrier de contenu (1 mois)", p5_t1_f3: "Conceptions graphiques Canva de base (10)",
+    p5_t1_f4: "Copywriting marketing",
+    p5_t2_name: "Croissance", p5_t2_label: "Gestion Mensuelle",
+    p5_t2_f1: "Gestion complète des réseaux sociaux", p5_t2_f2: "Gestion de communauté",
+    p5_t2_f3: "Campagnes d'email marketing", p5_t2_f4: "Stratégie de génération de leads",
+    p5_t2_f5: "Rapport de performance mensuel",
+    p5_t3_label: "Stratégie de Croissance Complète", p5_t3_f1: "Toutes les fonctionnalités du pack Croissance",
+    p5_t3_f2: "Stratégie et soutien publicitaires payants", p5_t3_f3: "Production de contenu de marque",
+    p5_t3_f4: "Copywriting de tunnel de vente", p5_t3_f5: "Appels stratégiques hebdomadaires",
+    p6_title: "Ventes à Forte Valeur et Génération de Leads", p6_sub: "Prise de rendez-vous, qualification de leads et soutien commercial",
+    p6_t1_label: "Qualification de Leads", p6_t1_f1: "Recherche de leads et constitution de listes",
+    p6_t1_f2: "Prospection à froid et prise de rendez-vous", p6_t1_f3: "Gestion des données CRM",
+    p6_t1_f4: "Qualification de base des leads",
+    p6_t2_name: "Croissance", p6_t2_label: "Gestion du Pipeline Commercial",
+    p6_t2_f1: "Campagne complète de génération de leads", p6_t2_f2: "Prise de rendez-vous et suivi",
+    p6_t2_f3: "Gestion du pipeline commercial", p6_t2_f4: "Rapports de performance hebdomadaires",
+    p6_t2_f5: "Configuration et optimisation du CRM",
+    p6_t3_label: "Soutien Complet d'Équipe Commerciale",
+    p6_t3_f1: "Équipe de soutien commercial dédiée",
+    p6_t3_f2: "Campagne commerciale sortante complète", p6_t3_f3: "Scripts et formation commerciale",
+    p6_t3_f4: "Analyse et prévision du pipeline", p6_t3_f5: "Appels stratégiques hebdomadaires avec la direction",
+    cta_title: "Vous N'Êtes Pas Sûr du Forfait Adapté ?",
+    cta_sub: "Contactez-nous pour une consultation gratuite — nous vous aiderons à choisir le bon niveau selon vos besoins et votre budget.",
+    cta_btn: "Réserver une Consultation Gratuite →",
+    footer_copyright: "© 2025 Eduxellence Solutions Bright Horizon. Tous droits réservés. · Abuja, Nigeria · eduxellencesolutions@gmail.com"
+  },
+  es: {
+    page_title: "Servicios y Precios — Eduxellence Tools",
+    nav_home: "Inicio", nav_services: "Servicios", nav_experts: "Expertos",
+    nav_stats: "Estadísticas", nav_clean: "Limpieza", nav_results: "Resultados",
+    nav_cta: "Consulta Gratuita",
+    crumb_home: "Inicio", crumb_services: "Servicios y Precios",
+    hero_title_1: "Servicios y", hero_title_2: "Precios",
+    hero_sub: "Paquetes por niveles para que cada cliente — estudiante, investigador, ONG o empresa — encuentre la opción adecuada.",
+    quick_research: "Investigación y Académico", quick_data: "Análisis de Datos y Estadísticas",
+    quick_teaching: "Enseñanza y Tutoría", quick_content: "Redacción de Contenido",
+    quick_marketing: "Marketing Digital", quick_sales: "Ventas de Alto Valor",
+    services_label: "Lo Que Ofrecemos", services_title: "Nuestros Pilares de Servicios",
+    services_sub: "Seis pilares de experiencia, cada uno con niveles flexibles adaptados a tu alcance y presupuesto.",
+    tier_starter: "Inicial", tier_basic: "Básico", tier_standard: "Estándar",
+    tier_premium: "Premium", tier_advanced: "Avanzado", tier_elite: "Élite",
+    badge_popular: "Más Popular", badge_value: "Mejor Valor",
+    cta_start: "Comenzar →", cta_book: "Reservar Sesión →",
+    cta_book_bundle: "Reservar Paquete →", cta_book_workshop: "Reservar Taller →",
+    per_chapter: "/capítulo", per_hr: "/h", per_mo: "/mes",
+    p1_title: "Servicios de Investigación y Académicos", p1_sub: "Desde apoyo de pregrado hasta consultoría de investigación completa",
+    p1_t1_label: "Corrección y Formato", p1_t1_f1: "Corrección de investigación (hasta 5.000 palabras)",
+    p1_t1_f2: "Formato académico (APA, MLA, Harvard, Chicago)", p1_t1_f3: "Limpieza de citas y verificación de referencias",
+    p1_t1_f4: "1 ronda de revisión",
+    p1_t2_label: "Revisión de Literatura y Edición", p1_t2_f1: "Revisión de literatura (hasta 30 fuentes)",
+    p1_t2_f2: "Edición y corrección de investigación", p1_t2_f3: "Diseño de cuestionario / encuesta",
+    p1_t2_f4: "Formato académico + gestión de citas", p1_t2_f5: "2 rondas de revisión",
+    p1_t3_label: "Apoyo de Tesis y Disertación", p1_t3_f1: "Apoyo de tesis capítulo por capítulo",
+    p1_t3_f2: "Redacción de propuesta de investigación", p1_t3_f3: "Orientación y diseño metodológico",
+    p1_t3_f4: "Planificación de recolección de datos", p1_t3_f5: "Revisiones ilimitadas",
+    p1_t4_label: "Consultoría en Investigación Académica", p1_t4_f1: "Apoyo completo desde propuesta hasta defensa",
+    p1_t4_f2: "Apoyo para revisión sistemática", p1_t4_f3: "Preparación de publicación de investigación",
+    p1_t4_f4: "Asistencia para búsqueda de subvenciones", p1_t4_f5: "Revisiones semanales dedicadas",
+    p2_title: "Análisis de Datos y Estadísticas",
+    p2_t1_label: "Limpieza e Ingreso de Datos", p2_t1_f1: "Ingreso y codificación de datos",
+    p2_t1_f2: "Limpieza y validación de datos", p2_t1_f3: "Estadísticas descriptivas",
+    p2_t1_f4: "Conjuntos de datos listos para Excel / SPSS",
+    p2_t2_label: "Análisis Estadístico", p2_t2_f1: "Pruebas T, ANOVA, Correlación",
+    p2_t2_f2: "Análisis de regresión", p2_t2_f3: "Análisis de datos de encuestas",
+    p2_t2_f4: "Interpretación de resultados", p2_t2_f5: "Redacción de informe estadístico",
+    p2_t3_label: "Econometría y Series Temporales", p2_t3_f1: "Análisis econométrico (EViews)",
+    p2_t3_f2: "Análisis de series temporales", p2_t3_f3: "Análisis de datos agrícolas",
+    p2_t3_f4: "Visualización de datos y paneles", p2_t3_f5: "Presentación de datos en PowerPoint",
+    p2_t4_label: "Consultoría Estadística", p2_t4_f1: "Análisis completo de datos de investigación",
+    p2_t4_f2: "Apoyo de Monitoreo y Evaluación", p2_t4_f3: "Creación de paneles personalizados",
+    p2_t4_f4: "Informes de datos para ONG / empresas", p2_t4_f5: "Consultoría estadística continua",
+    p3_title: "Enseñanza y Tutoría", p3_sub: "6+ años de experiencia en inglés, investigación, SPSS y más",
+    p3_t1_name: "Sesión Individual", p3_t1_label: "Tutoría de 1 Hora",
+    p3_t1_f1: "Tutoría de inglés / TEFL", p3_t1_f2: "Preparación WAEC / NECO",
+    p3_t1_f3: "Fundamentos de estadísticas y SPSS", p3_t1_f4: "Coaching en redacción académica",
+    p3_t2_name: "Paquete", p3_t2_label: "Paquete de 5 Sesiones",
+    p3_t2_f1: "5 sesiones de una hora (ahorra 20%)", p3_t2_f2: "Economía Agrícola / Métodos de Investigación",
+    p3_t2_f3: "Entrenamiento práctico de SPSS", p3_t2_f4: "Notas de sesión y recursos de estudio",
+    p3_t2_f5: "Horarios flexibles",
+    p3_t3_name: "Taller", p3_t3_label: "Taller de Capacitación en Investigación",
+    p3_t3_f1: "Taller de día completo o multi-sesión", p3_t3_f2: "SPSS, Metodología de Investigación o Redacción Académica",
+    p3_t3_f3: "Formato grupal o individual", p3_t3_f4: "Certificado de participación",
+    p3_t3_f5: "Materiales de capacitación incluidos",
+    p4_title: "Redacción y Creación de Contenido", p4_sub: "Artículos SEO, contenido educativo, e-books y más",
+    p4_t1_label: "Blog y Contenido Social", p4_t1_f1: "2 publicaciones de blog (800–1.000 palabras cada una)",
+    p4_t1_f2: "Contenido para redes sociales (1 semana)", p4_t1_f3: "Redacción de newsletter",
+    p4_t1_f4: "Optimización SEO básica",
+    p4_t2_label: "Artículos SEO y Contenido Web", p4_t2_f1: "4 artículos optimizados para SEO (1.200+ palabras)",
+    p4_t2_f2: "Contenido de sitio web (hasta 5 páginas)", p4_t2_f3: "Artículos basados en investigación",
+    p4_t2_f4: "Escritura de guiones para videos", p4_t2_f5: "Guías de estudio o notas de curso",
+    p4_t3_label: "E-Book y Formato Largo", p4_t3_f1: "Redacción de e-book (hasta 10.000 palabras)",
+    p4_t3_f2: "Paquetes de contenido educativo", p4_t3_f3: "Estrategia de contenido completa",
+    p4_t3_f4: "Salida formateada lista para publicar", p4_t3_f5: "2 rondas de revisión",
+    p5_title: "Marketing Digital", p5_sub: "Estrategia de crecimiento, gestión de redes sociales y copywriting",
+    p5_t1_label: "Configuración de Redes Sociales", p5_t1_f1: "Configuración de marketing en Facebook / WhatsApp",
+    p5_t1_f2: "Calendario de contenido (1 mes)", p5_t1_f3: "Diseños gráficos básicos en Canva (10)",
+    p5_t1_f4: "Copywriting de marketing",
+    p5_t2_name: "Crecimiento", p5_t2_label: "Gestión Mensual",
+    p5_t2_f1: "Gestión completa de redes sociales", p5_t2_f2: "Gestión de comunidad",
+    p5_t2_f3: "Campañas de email marketing", p5_t2_f4: "Estrategia de generación de leads",
+    p5_t2_f5: "Informe de rendimiento mensual",
+    p5_t3_label: "Estrategia de Crecimiento Completa", p5_t3_f1: "Todas las funciones del paquete Crecimiento",
+    p5_t3_f2: "Estrategia y soporte de anuncios pagados", p5_t3_f3: "Producción de contenido de marca",
+    p5_t3_f4: "Copywriting de embudo", p5_t3_f5: "Llamadas estratégicas semanales",
+    p6_title: "Ventas de Alto Valor y Generación de Leads", p6_sub: "Agendamiento de citas, calificación de leads y soporte de ventas",
+    p6_t1_label: "Calificación de Leads", p6_t1_f1: "Investigación de leads y creación de listas",
+    p6_t1_f2: "Prospección en frío y agendamiento de citas", p6_t1_f3: "Gestión de datos CRM",
+    p6_t1_f4: "Calificación básica de leads",
+    p6_t2_name: "Crecimiento", p6_t2_label: "Gestión del Pipeline de Ventas",
+    p6_t2_f1: "Campaña completa de generación de leads", p6_t2_f2: "Agendamiento de citas y seguimiento",
+    p6_t2_f3: "Gestión del pipeline de ventas", p6_t2_f4: "Informes semanales de rendimiento",
+    p6_t2_f5: "Configuración y optimización de CRM",
+    p6_t3_label: "Soporte Completo de Equipo de Ventas", p6_t3_f1: "Equipo dedicado de soporte de ventas",
+    p6_t3_f2: "Campaña de ventas salientes completa", p6_t3_f3: "Guiones y capacitación de ventas",
+    p6_t3_f4: "Análisis y previsión del pipeline", p6_t3_f5: "Llamadas estratégicas semanales con la dirección",
+    cta_title: "¿No Estás Seguro de Qué Paquete te Conviene?",
+    cta_sub: "Contáctanos para una consulta gratuita — te ayudaremos a elegir el nivel adecuado para tus necesidades y presupuesto.",
+    cta_btn: "Reservar una Consulta Gratuita →",
+    footer_copyright: "© 2025 Eduxellence Solutions Bright Horizon. Todos los derechos reservados. · Abuja, Nigeria · eduxellencesolutions@gmail.com"
+  }
+};
 
-  // Close menu on link click (mobile)
-  document.querySelectorAll('.nav-links a').forEach(link => {
-    link.addEventListener('click', () => {
-      document.querySelector('.hamburger')?.classList.remove('open');
-    });
-  });
+let activeLang = 'en';
 
-  // Smooth scroll for anchor links
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function(e) {
-      const href = this.getAttribute('href');
-      if (href === '#') return;
-      const target = document.querySelector(href);
-      if (target) {
-        e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    });
+function t(key) {
+  return translations[activeLang]?.[key] || translations.en[key] || key;
+}
+
+function applyTranslations(lang) {
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    const text = translations[lang]?.[key];
+    if (text) el.textContent = text;
   });
+  if (translations[lang]?.page_title) document.title = translations[lang].page_title;
+}
+
+function setSiteLanguage(lang) {
+  if (!translations[lang]) lang = 'en';
+  activeLang = lang;
+  localStorage.setItem('edux_lang', lang);
+  document.documentElement.lang = lang;
+  applyTranslations(lang);
+  const switcher = document.getElementById('lang-switcher');
+  if (switcher) switcher.value = lang;
+}
+
+function initLanguage() {
+  const saved = localStorage.getItem('edux_lang');
+  if (saved && translations[saved]) {
+    activeLang = saved;
+  } else {
+    const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    activeLang = translations[nav] ? nav : 'en';
+  }
+  document.documentElement.lang = activeLang;
+  applyTranslations(activeLang);
+  const switcher = document.getElementById('lang-switcher');
+  if (switcher) switcher.value = activeLang;
+}
+
+document.querySelector('.hamburger').addEventListener('click', function() {
+  this.classList.toggle('open');
+});
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.querySelector('.hamburger')?.classList.remove('open');
+  });
+});
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (href === '#') return;
+    const target = document.querySelector(href);
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+initLanguage();
 </script>
 </body>
 </html>
