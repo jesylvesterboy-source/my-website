@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Eduxellence Solutions | Research, Data & Digital Services</title>
+<title data-i18n="page_title">Eduxellence Solutions | Research, Data & Digital Services</title>
 <link rel="icon" type="image/x-icon" href="/Eduxellence.ico">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -105,6 +105,18 @@
     white-space: nowrap;
   }
   .nav-cta:hover { background: var(--gold-dark); }
+
+  .lang-select {
+    background: var(--white);
+    color: var(--ink);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.4rem 0.6rem;
+    font-size: 0.78rem;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+  }
+
   .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
   .hamburger span { width: 24px; height: 2px; background: var(--ink); transition: all 0.3s; }
 
@@ -578,19 +590,24 @@
   <div class="nav-logo">Eduxellence <span>Solutions</span></div>
   <ul class="nav-links">
     <li class="dropdown">
-      <a href="#" class="drop-trigger" onclick="toggleDropdown(event)">Services ▾</a>
+      <a href="#" class="drop-trigger" onclick="toggleDropdown(event)" data-i18n="nav_services">Services ▾</a>
       <div class="dropdown-content">
-        <a href="#stats"><span class="drop-icon">📊</span> Statistical Analysis</a>
-        <a href="#experts"><span class="drop-icon">👥</span> Expert Services</a>
-        <a href="#results"><span class="drop-icon">📊</span> School Management</a>
-        <a href="#clean"><span class="drop-icon">🧹</span> Data Cleaning</a>
+        <a href="#stats"><span class="drop-icon">📊</span> <span data-i18n="nav_services_stats">Statistical Analysis</span></a>
+        <a href="#experts"><span class="drop-icon">👥</span> <span data-i18n="nav_services_experts">Expert Services</span></a>
+        <a href="#results"><span class="drop-icon">📊</span> <span data-i18n="nav_services_results">School Management</span></a>
+        <a href="#clean"><span class="drop-icon">🧹</span> <span data-i18n="nav_services_clean">Data Cleaning</span></a>
       </div>
     </li>
-    <li><a href="#payment">Payment</a></li>
-    <li><a href="#faq">FAQ</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#payment" data-i18n="nav_payment">Payment</a></li>
+    <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
+    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
   </ul>
-  <a href="https://wa.me/2348135980311?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20consultation" target="_blank" class="nav-cta">Free Consultation</a>
+  <a href="https://wa.me/2348135980311?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20consultation" target="_blank" class="nav-cta" data-i18n="nav_cta">Free Consultation</a>
+  <select id="lang-switcher" class="lang-select" onchange="setSiteLanguage(this.value)">
+    <option value="en">English</option>
+    <option value="fr">Français</option>
+    <option value="es">Español</option>
+  </select>
   <div class="hamburger" onclick="this.classList.toggle('open'); document.querySelector('.dropdown').classList.toggle('open')">
     <span></span><span></span><span></span>
   </div>
@@ -598,41 +615,40 @@
 
 <!-- PLATFORM ANNOUNCEMENT -->
 <div class="platform-announce">
-  <p>
-    🎉 <strong>NEW!</strong> Our School Management System is now LIVE! 
-    <a href="https://results.eduxellence.org" target="_blank">results.eduxellence.org</a> — 
+  <p data-i18n="announce">
+    🎉 <strong>NEW!</strong> Our School Management System is now LIVE! results.eduxellence.org
   </p>
 </div>
 
 <!-- HERO -->
 <section class="hero">
   <div style="position:relative;z-index:1;">
-    <div class="hero-badge">Research · Data · Education · Digital</div>
-    <h1>Expert Services That <em>Elevate</em> Your Work</h1>
-    <p>From research assistance and statistical analysis to digital marketing and high-ticket sales — professional support tailored to your needs and budget.</p>
+    <div class="hero-badge" data-i18n="hero_badge">Research · Data · Education · Digital</div>
+    <h1 data-i18n="hero_title">Expert Services That Elevate Your Work</h1>
+    <p data-i18n="hero_sub">From research assistance and statistical analysis to digital marketing and high-ticket sales — professional support tailored to your needs and budget.</p>
     <div class="hero-actions">
-      <a href="#services" class="btn-primary">Explore Services ↓</a>
-      <a href="https://wa.me/2348135980311?text=Hello%2C%20I%20need%20help%20with%20a%20project" target="_blank" class="btn-outline">💬 WhatsApp Me</a>
-      <a href="https://results.eduxellence.org" target="_blank" class="btn-results">📊 Try Results Portal →</a>
+      <a href="#services" class="btn-primary" data-i18n="hero_cta_services">Explore Services ↓</a>
+      <a href="https://wa.me/2348135980311?text=Hello%2C%20I%20need%20help%20with%20a%20project" target="_blank" class="btn-outline" data-i18n="hero_cta_whatsapp">💬 WhatsApp Me</a>
+      <a href="https://results.eduxellence.org" target="_blank" class="btn-results" data-i18n="hero_cta_results">📊 Try Results Portal →</a>
     </div>
   </div>
 </section>
 
 <!-- TRUST BAR -->
 <div class="trust-bar">
-  <div class="trust-item"><div class="trust-dot"></div><strong>6+ Years</strong>&nbsp;Teaching & Research Experience</div>
-  <div class="trust-item"><div class="trust-dot"></div><strong>4 Service Platforms</strong>&nbsp;Under One Roof</div>
-  <div class="trust-item"><div class="trust-dot"></div><strong>SPSS · EViews · Excel · Python · R</strong>&nbsp;Certified Tools</div>
-  <div class="trust-item"><div class="trust-dot"></div>Services from&nbsp;<strong>$50</strong></div>
-  <div class="trust-item"><div class="trust-dot"></div><strong>48-Hour</strong>&nbsp;Turnaround (Most Packages)</div>
+  <div class="trust-item"><div class="trust-dot"></div><span data-i18n="trust_1">6+ Years Teaching & Research Experience</span></div>
+  <div class="trust-item"><div class="trust-dot"></div><span data-i18n="trust_2">4 Service Platforms Under One Roof</span></div>
+  <div class="trust-item"><div class="trust-dot"></div><span data-i18n="trust_3">SPSS · EViews · Excel · Python · R Certified Tools</span></div>
+  <div class="trust-item"><div class="trust-dot"></div><span data-i18n="trust_4">Services from $50</span></div>
+  <div class="trust-item"><div class="trust-dot"></div><span data-i18n="trust_5">48-Hour Turnaround (Most Packages)</span></div>
 </div>
 
 <!-- SERVICES DOMAINS SECTION -->
 <section id="services">
   <div class="section-head center">
-    <span class="section-label">Our Platforms</span>
-    <h2 class="section-title">Service Domains</h2>
-    <p class="section-sub">Explore our suite of professional data and education platforms — from free tools to enterprise solutions.</p>
+    <span class="section-label" data-i18n="services_label">Our Platforms</span>
+    <h2 class="section-title" data-i18n="services_title">Service Domains</h2>
+    <p class="section-sub" data-i18n="services_sub">Explore our suite of professional data and education platforms — from free tools to enterprise solutions.</p>
   </div>
 
   <!-- 1. STATS -->
@@ -640,25 +656,23 @@
     <div class="domain-header">
       <div class="domain-icon gold">📊</div>
       <div>
-        <div class="domain-title">Statistical Analysis</div>
-        <div class="domain-sub">Run 12 professional statistical tests directly in your browser</div>
+        <div class="domain-title" data-i18n="stats_title">Statistical Analysis</div>
+        <div class="domain-sub" data-i18n="stats_sub">Run 12 professional statistical tests directly in your browser</div>
       </div>
-      <span class="domain-badge gold-badge">Free + Pay-per-use</span>
+      <span class="domain-badge gold-badge" data-i18n="stats_badge">Free + Pay-per-use</span>
     </div>
-    <p class="domain-desc">
-      Upload your dataset and run professional statistical tests — Chi-Square, T-Test, ANOVA, 
-      Correlation, Linear/Logistic Regression, PCA, Factor Analysis, ARIMA, and more. 
-      Get publication-ready charts, APA-formatted tables, assumption checks, and plain-English interpretation — instantly.
+    <p class="domain-desc" data-i18n="stats_desc">
+      Upload your dataset and run professional statistical tests — Chi-Square, T-Test, ANOVA, Correlation, Linear/Logistic Regression, PCA, Factor Analysis, ARIMA, and more. Get publication-ready charts, APA-formatted tables, assumption checks, and plain-English interpretation — instantly.
     </p>
     <div class="domain-features">
-      <div class="domain-feature">Chi-Square, T-Test, ANOVA</div>
-      <div class="domain-feature">Correlation &amp; Linear Regression</div>
-      <div class="domain-feature">Logistic Regression &amp; PCA</div>
-      <div class="domain-feature">Factor Analysis &amp; ARIMA</div>
-      <div class="domain-feature">Mann-Whitney &amp; Kruskal-Wallis</div>
-      <div class="domain-feature">APA citation + interpretation</div>
+      <div class="domain-feature" data-i18n="stats_f1">Chi-Square, T-Test, ANOVA</div>
+      <div class="domain-feature" data-i18n="stats_f2">Correlation & Linear Regression</div>
+      <div class="domain-feature" data-i18n="stats_f3">Logistic Regression & PCA</div>
+      <div class="domain-feature" data-i18n="stats_f4">Factor Analysis & ARIMA</div>
+      <div class="domain-feature" data-i18n="stats_f5">Mann-Whitney & Kruskal-Wallis</div>
+      <div class="domain-feature" data-i18n="stats_f6">APA citation + interpretation</div>
     </div>
-    <a href="https://stats.eduxellence.org" target="_blank" class="domain-cta gold-cta">📊 Open Statistical Analysis →</a>
+    <a href="https://stats.eduxellence.org" target="_blank" class="domain-cta gold-cta" data-i18n="stats_cta">📊 Open Statistical Analysis →</a>
   </div>
 
   <!-- 2. EXPERTS -->
@@ -666,58 +680,56 @@
     <div class="domain-header">
       <div class="domain-icon blue">👥</div>
       <div>
-        <div class="domain-title">Expert Services</div>
-        <div class="domain-sub">Connect with verified data analysts, researchers, and software development experts</div>
+        <div class="domain-title" data-i18n="experts_title">Expert Services</div>
+        <div class="domain-sub" data-i18n="experts_sub">Connect with verified data analysts, researchers, and software development experts</div>
       </div>
-      <span class="domain-badge blue-badge">Expert Services</span>
+      <span class="domain-badge blue-badge" data-i18n="experts_badge">Expert Services</span>
     </div>
-    <p class="domain-desc">
-      From descriptive analytics to predictive modeling — we help you transform raw data into 
-      actionable insights. Our team handles survey analysis, econometric modeling, time series 
-      forecasting, data visualization, and full research data analysis using SPSS, EViews, R, and Python.
+    <p class="domain-desc" data-i18n="experts_desc">
+      From descriptive analytics to predictive modeling — we help you transform raw data into actionable insights. Our team handles survey analysis, econometric modeling, time series forecasting, data visualization, and full research data analysis using SPSS, EViews, R, and Python.
     </p>
     <div class="domain-features">
-      <div class="domain-feature blue-check">Descriptive &amp; Statistical Analysis</div>
-      <div class="domain-feature blue-check">Time Series &amp; Forecasting</div>
-      <div class="domain-feature blue-check">Econometric Modeling</div>
-      <div class="domain-feature blue-check">Survey Data Analysis</div>
-      <div class="domain-feature blue-check">Data Visualization &amp; Dashboards</div>
-      <div class="domain-feature blue-check">Predictive Analytics</div>
+      <div class="domain-feature blue-check" data-i18n="experts_f1">Descriptive & Statistical Analysis</div>
+      <div class="domain-feature blue-check" data-i18n="experts_f2">Time Series & Forecasting</div>
+      <div class="domain-feature blue-check" data-i18n="experts_f3">Econometric Modeling</div>
+      <div class="domain-feature blue-check" data-i18n="experts_f4">Survey Data Analysis</div>
+      <div class="domain-feature blue-check" data-i18n="experts_f5">Data Visualization & Dashboards</div>
+      <div class="domain-feature blue-check" data-i18n="experts_f6">Predictive Analytics</div>
     </div>
-    <a href="https://experts.eduxellence.org" target="_blank" class="domain-cta blue-cta">👥 Explore Expert Services →</a>
+    <a href="https://experts.eduxellence.org" target="_blank" class="domain-cta blue-cta" data-i18n="experts_cta">👥 Explore Expert Services →</a>
   </div>
 
   <!-- 3. RESULTS (School Management) -->
   <div id="results" class="results-bg">
     <div class="section-head center" style="margin-bottom:2rem;">
-      <span class="section-label" style="color:var(--gold);">Live Platform</span>
-      <h2 class="section-title">School Management System</h2>
-      <p class="section-sub">A complete solution for schools, universities, and training centres to manage students, classes, scores, and reports.</p>
+      <span class="section-label" style="color:var(--gold);" data-i18n="results_label">Live Platform</span>
+      <h2 class="section-title" data-i18n="results_title">School Management System</h2>
+      <p class="section-sub" data-i18n="results_sub">A complete solution for schools, universities, and training centres to manage students, classes, scores, and reports.</p>
     </div>
     <div class="results-features">
       <div class="results-feature">
         <span class="icon">👨‍🎓</span>
-        <h3>Student Management</h3>
-        <p>Add, import, and manage student profiles with ease.</p>
+        <h3 data-i18n="results_f1_h">Student Management</h3>
+        <p data-i18n="results_f1_p">Add, import, and manage student profiles with ease.</p>
       </div>
       <div class="results-feature">
         <span class="icon">📚</span>
-        <h3>Class & Subject Setup</h3>
-        <p>Create classes, assign subjects, and set up grading templates.</p>
+        <h3 data-i18n="results_f2_h">Class & Subject Setup</h3>
+        <p data-i18n="results_f2_p">Create classes, assign subjects, and set up grading templates.</p>
       </div>
       <div class="results-feature">
         <span class="icon">✏️</span>
-        <h3>Score Entry & Auto-Save</h3>
-        <p>Enter scores that auto-save as you type. No save button needed.</p>
+        <h3 data-i18n="results_f3_h">Score Entry & Auto-Save</h3>
+        <p data-i18n="results_f3_p">Enter scores that auto-save as you type. No save button needed.</p>
       </div>
       <div class="results-feature">
         <span class="icon">📊</span>
-        <h3>Report Generation</h3>
-        <p>Generate broadsheets, result cards, and class summaries instantly.</p>
+        <h3 data-i18n="results_f4_h">Report Generation</h3>
+        <p data-i18n="results_f4_p">Generate broadsheets, result cards, and class summaries instantly.</p>
       </div>
     </div>
     <div class="results-cta">
-      <a href="https://results.eduxellence.org" target="_blank" class="btn-results-big">
+      <a href="https://results.eduxellence.org" target="_blank" class="btn-results-big" data-i18n="results_cta">
         🚀 Launch Results Portal →
       </a>
     </div>
@@ -728,55 +740,53 @@
     <div class="domain-header">
       <div class="domain-icon teal">🧹</div>
       <div>
-        <div class="domain-title">Data Cleaning</div>
-        <div class="domain-sub">Clean messy CSV/Excel files automatically in seconds</div>
+        <div class="domain-title" data-i18n="clean_title">Data Cleaning</div>
+        <div class="domain-sub" data-i18n="clean_sub">Clean messy CSV/Excel files automatically in seconds</div>
       </div>
-      <span class="domain-badge teal-badge">Free Forever</span>
+      <span class="domain-badge teal-badge" data-i18n="clean_badge">Free Forever</span>
     </div>
-    <p class="domain-desc">
-      Upload a messy CSV or Excel file and download a perfectly cleaned version instantly.
-      11 automated cleaning stages handle duplicates, missing values, mixed date formats,
-      currency symbols, inconsistent categories, and outliers — no installation or account required.
+    <p class="domain-desc" data-i18n="clean_desc">
+      Upload a messy CSV or Excel file and download a perfectly cleaned version instantly. 11 automated cleaning stages handle duplicates, missing values, mixed date formats, currency symbols, inconsistent categories, and outliers — no installation or account required.
     </p>
     <div class="domain-features">
-      <div class="domain-feature teal-check">Whitespace stripping &amp; null standardisation</div>
-      <div class="domain-feature teal-check">Date &amp; currency parsing</div>
-      <div class="domain-feature teal-check">Duplicate removal &amp; outlier flagging</div>
-      <div class="domain-feature teal-check">Missing value imputation</div>
-      <div class="domain-feature teal-check">Category standardisation</div>
-      <div class="domain-feature teal-check">Column intelligence report</div>
+      <div class="domain-feature teal-check" data-i18n="clean_f1">Whitespace stripping & null standardisation</div>
+      <div class="domain-feature teal-check" data-i18n="clean_f2">Date & currency parsing</div>
+      <div class="domain-feature teal-check" data-i18n="clean_f3">Duplicate removal & outlier flagging</div>
+      <div class="domain-feature teal-check" data-i18n="clean_f4">Missing value imputation</div>
+      <div class="domain-feature teal-check" data-i18n="clean_f5">Category standardisation</div>
+      <div class="domain-feature teal-check" data-i18n="clean_f6">Column intelligence report</div>
     </div>
-    <a href="https://clean.eduxellence.org" target="_blank" class="domain-cta teal-cta">🧹 Open Data Cleaner →</a>
+    <a href="https://clean.eduxellence.org" target="_blank" class="domain-cta teal-cta" data-i18n="clean_cta">🧹 Open Data Cleaner →</a>
   </div>
 </section>
 
 <!-- HOW IT WORKS -->
 <section>
   <div class="section-head center">
-    <span class="section-label">The Process</span>
-    <h2 class="section-title">How It Works</h2>
-    <p class="section-sub">Simple, transparent, and stress-free — from inquiry to delivery.</p>
+    <span class="section-label" data-i18n="how_label">The Process</span>
+    <h2 class="section-title" data-i18n="how_title">How It Works</h2>
+    <p class="section-sub" data-i18n="how_sub">Simple, transparent, and stress-free — from inquiry to delivery.</p>
   </div>
   <div class="how-grid">
     <div class="how-card">
       <div class="how-num">1</div>
-      <h3>Choose Your Service</h3>
-      <p>Browse our 4 service platforms and select the one that matches your scope and budget.</p>
+      <h3 data-i18n="how_1_h">Choose Your Service</h3>
+      <p data-i18n="how_1_p">Browse our 4 service platforms and select the one that matches your scope and budget.</p>
     </div>
     <div class="how-card">
       <div class="how-num">2</div>
-      <h3>Reach Out</h3>
-      <p>Contact via WhatsApp or email. We'll clarify scope and confirm your package within 24hrs.</p>
+      <h3 data-i18n="how_2_h">Reach Out</h3>
+      <p data-i18n="how_2_p">Contact via WhatsApp or email. We'll clarify scope and confirm your package within 24hrs.</p>
     </div>
     <div class="how-card">
       <div class="how-num">3</div>
-      <h3>Make Payment</h3>
-      <p>Pay securely via Payoneer, Raenest, or bank transfer. We begin work upon confirmation.</p>
+      <h3 data-i18n="how_3_h">Make Payment</h3>
+      <p data-i18n="how_3_p">Pay securely via Payoneer, Raenest, or bank transfer. We begin work upon confirmation.</p>
     </div>
     <div class="how-card">
       <div class="how-num">4</div>
-      <h3>Receive Deliverable</h3>
-      <p>Your completed work is delivered on time. Revisions included in most packages.</p>
+      <h3 data-i18n="how_4_h">Receive Deliverable</h3>
+      <p data-i18n="how_4_p">Your completed work is delivered on time. Revisions included in most packages.</p>
     </div>
   </div>
 </section>
@@ -784,79 +794,79 @@
 <!-- PAYMENT -->
 <section id="payment" class="payment-bg">
   <div class="section-head center">
-    <span class="section-label">Payments</span>
-    <h2 class="section-title" style="color:#fff">Flexible Payment Options</h2>
-    <p class="section-sub">Pay from anywhere in the world — securely and easily.</p>
+    <span class="section-label" data-i18n="pay_label">Payments</span>
+    <h2 class="section-title" style="color:#fff" data-i18n="pay_title">Flexible Payment Options</h2>
+    <p class="section-sub" data-i18n="pay_sub">Pay from anywhere in the world — securely and easily.</p>
   </div>
   <div class="pay-grid">
     <div class="pay-card">
       <div class="pay-icon">💳</div>
-      <h3>Payoneer</h3>
-      <p>International clients can pay via Payoneer. A unique, secure payment link will be sent to you after confirming your package.</p>
-      <a href="#" onclick="alert('Please contact us via WhatsApp or email to receive your unique Payoneer payment link.'); return false;">Contact us for payment link →</a>
+      <h3 data-i18n="pay_1_h">Payoneer</h3>
+      <p data-i18n="pay_1_p">International clients can pay via Payoneer. A unique, secure payment link will be sent to you after confirming your package.</p>
+      <a href="#" onclick="alert(t('pay_1_alert')); return false;" data-i18n="pay_1_link">Contact us for payment link →</a>
     </div>
     <div class="pay-card">
       <div class="pay-icon">🏦</div>
-      <h3>Raenest (Virtual USD/GBP)</h3>
-      <p>Direct transfer to a virtual account. After we confirm your service, we will provide a secure, one-time payment link or account details.</p>
-      <a href="#" onclick="alert('Please reach out to us directly to request a secure Raenest payment link for your project.'); return false;">Request payment link →</a>
+      <h3 data-i18n="pay_2_h">Raenest (Virtual USD/GBP)</h3>
+      <p data-i18n="pay_2_p">Direct transfer to a virtual account. After we confirm your service, we will provide a secure, one-time payment link or account details.</p>
+      <a href="#" onclick="alert(t('pay_2_alert')); return false;" data-i18n="pay_2_link">Request payment link →</a>
     </div>
     <div class="pay-card">
       <div class="pay-icon">💬</div>
-      <h3>WhatsApp to Confirm</h3>
-      <p>Message us first — we'll send you exact account details for your preferred payment method.</p>
-      <a href="https://wa.me/2348135980311?text=I'd%20like%20payment%20details%20for%20a%20service" target="_blank">Chat Now →</a>
+      <h3 data-i18n="pay_3_h">WhatsApp to Confirm</h3>
+      <p data-i18n="pay_3_p">Message us first — we'll send you exact account details for your preferred payment method.</p>
+      <a href="https://wa.me/2348135980311?text=I'd%20like%20payment%20details%20for%20a%20service" target="_blank" data-i18n="pay_3_link">Chat Now →</a>
     </div>
     <div class="pay-card">
       <div class="pay-icon">📧</div>
-      <h3>Email Invoice</h3>
-      <p>Request a formal invoice via email for institutional or NGO payments.</p>
-      <a href="mailto:eduxellencesolutions@gmail.com">Request Invoice →</a>
+      <h3 data-i18n="pay_4_h">Email Invoice</h3>
+      <p data-i18n="pay_4_p">Request a formal invoice via email for institutional or NGO payments.</p>
+      <a href="mailto:eduxellencesolutions@gmail.com" data-i18n="pay_4_link">Request Invoice →</a>
     </div>
   </div>
-  <div class="pay-note">
-    <strong>💡 How to pay:</strong> Reach out on WhatsApp or email first → confirm your service package → we will email you a <strong>unique, secure payment link</strong> (not a permanent one) → click the link to pay via card or bank transfer → work begins within 24 hours of payment confirmation. A 50% deposit is required for packages above $200.
+  <div class="pay-note" data-i18n="pay_note">
+    <strong>💡 How to pay:</strong> Reach out on WhatsApp or email first → confirm your service package → we will email you a unique, secure payment link (not a permanent one) → click the link to pay via card or bank transfer → work begins within 24 hours of payment confirmation. A 50% deposit is required for packages above $200.
   </div>
 </section>
 
 <!-- TESTIMONIALS -->
 <section>
   <div class="section-head center">
-    <span class="section-label">Social Proof</span>
-    <h2 class="section-title">What Clients Say</h2>
-    <p class="section-sub">Real results for real people — students, researchers, and businesses.</p>
+    <span class="section-label" data-i18n="test_label">Social Proof</span>
+    <h2 class="section-title" data-i18n="test_title">What Clients Say</h2>
+    <p class="section-sub" data-i18n="test_sub">Real results for real people — students, researchers, and businesses.</p>
   </div>
   <div class="test-grid">
     <div class="test-card">
       <div class="test-stars">★★★★★</div>
-      <p class="test-quote">"Thank you Eduxellence for your quick work. I really appreciate your professionalism, speed, and attention to detail."</p>
+      <p class="test-quote" data-i18n="test_1_quote">"Thank you Eduxellence for your quick work. I really appreciate your professionalism, speed, and attention to detail."</p>
       <div class="test-author">
         <div class="test-avatar">TA</div>
         <div>
           <div class="test-name">Tyler A.</div>
-          <div class="test-role">Satisfied Client</div>
+          <div class="test-role" data-i18n="test_role_client">Satisfied Client</div>
         </div>
       </div>
     </div>
     <div class="test-card">
       <div class="test-stars">★★★★★</div>
-      <p class="test-quote">"Eduxellence delivered exceptional work — rigorous, well-structured, and thoroughly researched. Communication was excellent throughout, and the final manuscript exceeded my expectations."</p>
+      <p class="test-quote" data-i18n="test_2_quote">"Eduxellence delivered exceptional work — rigorous, well-structured, and thoroughly researched. Communication was excellent throughout, and the final manuscript exceeded my expectations."</p>
       <div class="test-author">
         <div class="test-avatar">AT</div>
         <div>
           <div class="test-name">Alex Trufia</div>
-          <div class="test-role">5/5 Rating</div>
+          <div class="test-role" data-i18n="test_role_5">5/5 Rating</div>
         </div>
       </div>
     </div>
     <div class="test-card">
       <div class="test-stars">★★★★★</div>
-      <p class="test-quote">"Eduxellence delivered on what I asked for and was able to identify my need. I would recommend Eduxellence for your project needs."</p>
+      <p class="test-quote" data-i18n="test_3_quote">"Eduxellence delivered on what I asked for and was able to identify my need. I would recommend Eduxellence for your project needs."</p>
       <div class="test-author">
         <div class="test-avatar">JY</div>
         <div>
           <div class="test-name">Jason Yao</div>
-          <div class="test-role">5/5 Rating</div>
+          <div class="test-role" data-i18n="test_role_5">5/5 Rating</div>
         </div>
       </div>
     </div>
@@ -866,41 +876,41 @@
 <!-- FAQ -->
 <section id="faq" class="faq-bg">
   <div class="section-head center">
-    <span class="section-label">Questions</span>
-    <h2 class="section-title">Frequently Asked</h2>
+    <span class="section-label" data-i18n="faq_label">Questions</span>
+    <h2 class="section-title" data-i18n="faq_title">Frequently Asked</h2>
   </div>
   <div class="faq-list">
     <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">How do I get started? <span>+</span></button>
-      <div class="faq-a">Simply reach out via WhatsApp (+234 813 598 0311) or email (eduxellencesolutions@gmail.com), describe your project, and we'll recommend the right package and confirm next steps within 24 hours.</div>
+      <button class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq_1_q">How do I get started?</span> <span>+</span></button>
+      <div class="faq-a" data-i18n="faq_1_a">Simply reach out via WhatsApp (+234 813 598 0311) or email (eduxellencesolutions@gmail.com), describe your project, and we'll recommend the right package and confirm next steps within 24 hours.</div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">Do you offer revisions? <span>+</span></button>
-      <div class="faq-a">Yes. Every package includes at least one revision round. Standard and Premium packages include 2 rounds, and Elite packages come with unlimited revisions to ensure you are completely satisfied.</div>
+      <button class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq_2_q">Do you offer revisions?</span> <span>+</span></button>
+      <div class="faq-a" data-i18n="faq_2_a">Yes. Every package includes at least one revision round. Standard and Premium packages include 2 rounds, and Elite packages come with unlimited revisions to ensure you are completely satisfied.</div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">How long does delivery take? <span>+</span></button>
-      <div class="faq-a">Most basic packages are delivered within 48 hours. Standard packages take 3–5 business days. Premium and Elite packages are scoped on a project-by-project basis. Rush delivery is available on request for an additional fee.</div>
+      <button class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq_3_q">How long does delivery take?</span> <span>+</span></button>
+      <div class="faq-a" data-i18n="faq_3_a">Most basic packages are delivered within 48 hours. Standard packages take 3–5 business days. Premium and Elite packages are scoped on a project-by-project basis. Rush delivery is available on request for an additional fee.</div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">Is my work kept confidential? <span>+</span></button>
-      <div class="faq-a">Absolutely. All client work is strictly confidential. We do not share, publish, or repurpose your documents in any way. A Non-Disclosure Agreement (NDA) is available on request for sensitive projects.</div>
+      <button class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq_4_q">Is my work kept confidential?</span> <span>+</span></button>
+      <div class="faq-a" data-i18n="faq_4_a">Absolutely. All client work is strictly confidential. We do not share, publish, or repurpose your documents in any way. A Non-Disclosure Agreement (NDA) is available on request for sensitive projects.</div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">Can I pay in Nigerian Naira? <span>+</span></button>
-      <div class="faq-a">Yes! Local clients can pay via bank transfer in NGN at the current exchange rate. International clients are recommended to use Payoneer or Raenest. Message us on WhatsApp for account details.</div>
+      <button class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq_5_q">Can I pay in Nigerian Naira?</span> <span>+</span></button>
+      <div class="faq-a" data-i18n="faq_5_a">Yes! Local clients can pay via bank transfer in NGN at the current exchange rate. International clients are recommended to use Payoneer or Raenest. Message us on WhatsApp for account details.</div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">Do you work with NGOs and institutions? <span>+</span></button>
-      <div class="faq-a">Yes. We work with NGOs, academic institutions, businesses, and government agencies. Formal invoices and MoUs are available. Contact us for customised institutional pricing.</div>
+      <button class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq_6_q">Do you work with NGOs and institutions?</span> <span>+</span></button>
+      <div class="faq-a" data-i18n="faq_6_a">Yes. We work with NGOs, academic institutions, businesses, and government agencies. Formal invoices and MoUs are available. Contact us for customised institutional pricing.</div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">Is the Results Portal free? <span>+</span></button>
-      <div class="faq-a">Yes! The Results Portal at <a href="https://results.eduxellence.org" target="_blank" style="color:var(--gold);">results.eduxellence.org</a> is completely free to start. Sign up and start managing your school today.</div>
+      <button class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq_7_q">Is the Results Portal free?</span> <span>+</span></button>
+      <div class="faq-a" data-i18n="faq_7_a">Yes! The Results Portal at results.eduxellence.org is completely free to start. Sign up and start managing your school today.</div>
     </div>
     <div class="faq-item">
-      <button class="faq-q" onclick="toggleFaq(this)">What are the free tools available? <span>+</span></button>
-      <div class="faq-a">Eduxellence offers two free tools: <a href="https://stats.eduxellence.org" target="_blank" style="color:var(--gold);">stats.eduxellence.org</a> for statistical analysis (descriptive statistics free, advanced tests use credits) and <a href="https://clean.eduxellence.org" target="_blank" style="color:var(--gold);">clean.eduxellence.org</a> for automated data cleaning (completely free forever).</div>
+      <button class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq_8_q">What are the free tools available?</span> <span>+</span></button>
+      <div class="faq-a" data-i18n="faq_8_a">Eduxellence offers two free tools: stats.eduxellence.org for statistical analysis (descriptive statistics free, advanced tests use credits) and clean.eduxellence.org for automated data cleaning (completely free forever).</div>
     </div>
   </div>
 </section>
@@ -908,9 +918,9 @@
 <!-- CONTACT -->
 <section id="contact" class="contact-bg">
   <div class="section-head center">
-    <span class="section-label">Get In Touch</span>
-    <h2 class="section-title">Contact &amp; Support</h2>
-    <p class="section-sub">Need help or have a question? Contact our support team for assistance, enquiries or feedback.</p>
+    <span class="section-label" data-i18n="contact_label">Get In Touch</span>
+    <h2 class="section-title" data-i18n="contact_title">Contact & Support</h2>
+    <p class="section-sub" data-i18n="contact_sub">Need help or have a question? Contact our support team for assistance, enquiries or feedback.</p>
   </div>
   <div class="contact-grid">
     <div>
@@ -918,7 +928,7 @@
         <a href="tel:+2348135980311" class="contact-link">
           <div class="contact-link-icon">📞</div>
           <div class="contact-link-text">
-            <div class="contact-link-label">Phone Support</div>
+            <div class="contact-link-label" data-i18n="contact_phone_label">Phone Support</div>
             <div class="contact-link-value">+234 813 598 0311</div>
           </div>
           <span style="color:var(--gold); font-size:0.85rem;">→</span>
@@ -926,7 +936,7 @@
         <a href="https://wa.me/2348135980311?text=Hello%2C%20I'd%20like%20to%20discuss%20a%20project" target="_blank" class="contact-link">
           <div class="contact-link-icon">💬</div>
           <div class="contact-link-text">
-            <div class="contact-link-label">WhatsApp</div>
+            <div class="contact-link-label" data-i18n="contact_wa_label">WhatsApp</div>
             <div class="contact-link-value">+234 813 598 0311</div>
           </div>
           <span style="color:var(--gold); font-size:0.85rem;">→</span>
@@ -934,7 +944,7 @@
         <a href="mailto:eduxellencesolutions@gmail.com" class="contact-link">
           <div class="contact-link-icon">✉️</div>
           <div class="contact-link-text">
-            <div class="contact-link-label">Email</div>
+            <div class="contact-link-label" data-i18n="contact_email_label">Email</div>
             <div class="contact-link-value">eduxellencesolutions@gmail.com</div>
           </div>
           <span style="color:var(--gold); font-size:0.85rem;">→</span>
@@ -942,7 +952,7 @@
         <a href="https://results.eduxellence.org" target="_blank" class="contact-link" style="border-color: var(--gold); background: var(--gold-light);">
           <div class="contact-link-icon" style="background: var(--gold); color: white;">📊</div>
           <div class="contact-link-text">
-            <div class="contact-link-label">Live Platform</div>
+            <div class="contact-link-label" data-i18n="contact_live_label">Live Platform</div>
             <div class="contact-link-value" style="color: var(--gold-dark);">results.eduxellence.org</div>
           </div>
           <span style="color:var(--gold); font-size:0.85rem;">→</span>
@@ -953,23 +963,23 @@
         <a href="https://www.linkedin.com/in/jeremiah-sylvester-4aa906414" target="_blank" rel="noopener noreferrer" class="social-btn">🔗 LinkedIn</a>
         <a href="https://x.com/eduxelsolutions" target="_blank" rel="noopener noreferrer" class="social-btn">𝕏 Twitter/X</a>
       </div>
-      <p style="font-size:0.78rem; color:var(--muted); margin-top:1rem;">📍 Abuja, Nigeria &nbsp;·&nbsp; Available globally (remote)</p>
+      <p style="font-size:0.78rem; color:var(--muted); margin-top:1rem;" data-i18n="contact_location">📍 Abuja, Nigeria · Available globally (remote)</p>
     </div>
     <div class="consult-box">
-      <h3>Book a Free Consultation</h3>
-      <p>Tell us about your project and we'll get back to you within 24 hours.</p>
+      <h3 data-i18n="consult_title">Book a Free Consultation</h3>
+      <p data-i18n="consult_sub">Tell us about your project and we'll get back to you within 24 hours.</p>
       <div class="consult-form">
-        <input type="text" placeholder="Your full name" id="cf-name">
-        <input type="email" placeholder="Your email address" id="cf-email">
+        <input type="text" placeholder="Your full name" id="cf-name" data-i18n-placeholder="consult_name_ph">
+        <input type="email" placeholder="Your email address" id="cf-email" data-i18n-placeholder="consult_email_ph">
         <select id="cf-service">
-          <option value="" disabled selected>Select a service</option>
-          <option>Statistical Analysis (stats.eduxellence.org)</option>
-          <option>Expert Services (experts.eduxellence.org)</option>
-          <option>School Management (results.eduxellence.org)</option>
-          <option>Data Cleaning (clean.eduxellence.org)</option>
+          <option value="" disabled selected data-i18n="consult_service_ph">Select a service</option>
+          <option data-i18n="consult_opt_stats">Statistical Analysis (stats.eduxellence.org)</option>
+          <option data-i18n="consult_opt_experts">Expert Services (experts.eduxellence.org)</option>
+          <option data-i18n="consult_opt_results">School Management (results.eduxellence.org)</option>
+          <option data-i18n="consult_opt_clean">Data Cleaning (clean.eduxellence.org)</option>
         </select>
-        <textarea placeholder="Briefly describe your project or what you need help with..." id="cf-msg"></textarea>
-        <button class="consult-submit" onclick="submitConsult()">Send Enquiry via WhatsApp →</button>
+        <textarea placeholder="Briefly describe your project or what you need help with..." id="cf-msg" data-i18n-placeholder="consult_msg_ph"></textarea>
+        <button class="consult-submit" onclick="submitConsult()" data-i18n="consult_submit">Send Enquiry via WhatsApp →</button>
       </div>
     </div>
   </div>
@@ -980,14 +990,11 @@
   <p style="margin-bottom:0.5rem; font-family:'Playfair Display',serif; font-size:1rem; color:rgba(255,255,255,0.7);">
     Eduxellence <strong>Solutions</strong>
   </p>
-  <p>© 2025 Eduxellence Solutions Bright Horizon. All rights reserved. &nbsp;·&nbsp; Abuja, Nigeria &nbsp;·&nbsp;
-    <a href="mailto:eduxellencesolutions@gmail.com">eduxellencesolutions@gmail.com</a> &nbsp;·&nbsp;
-    <a href="https://results.eduxellence.org" target="_blank">📊 results.eduxellence.org</a>
-  </p>
+  <p data-i18n="footer_copyright">© 2025 Eduxellence Solutions Bright Horizon. All rights reserved. · Abuja, Nigeria · eduxellencesolutions@gmail.com · 📊 results.eduxellence.org</p>
   <p style="margin-top:0.5rem; font-size:0.78rem;">
-    <a href="/terms" style="color:rgba(255,255,255,0.4);">Terms of Service</a> ·
-    <a href="/privacy" style="color:rgba(255,255,255,0.4);">Privacy Policy</a> ·
-    <a href="/refund" style="color:rgba(255,255,255,0.4);">Refund Policy</a>
+    <a href="/terms" style="color:rgba(255,255,255,0.4);" data-i18n="footer_terms">Terms of Service</a> ·
+    <a href="/privacy" style="color:rgba(255,255,255,0.4);" data-i18n="footer_privacy">Privacy Policy</a> ·
+    <a href="/refund" style="color:rgba(255,255,255,0.4);" data-i18n="footer_refund">Refund Policy</a>
   </p>
   <p style="margin-top:0.5rem; font-size:0.75rem; color:rgba(255,255,255,0.3);">
     <a href="https://stats.eduxellence.org" target="_blank" style="color:rgba(255,255,255,0.4);">stats</a> ·
@@ -996,7 +1003,7 @@
     <a href="https://results.eduxellence.org" target="_blank" style="color:rgba(255,255,255,0.4);">results</a>
   </p>
   <div class="footer-credit">
-    <p>Designed and Developed by Eduxellence Solutions Bright Horizon Ltd.</p>
+    <p data-i18n="footer_credit">Designed and Developed by Eduxellence Solutions Bright Horizon Ltd.</p>
     <p class="footer-contact">
       <a href="tel:+2348135980311">Phone: +234 813 598 0311</a>
       <a href="mailto:eduxellencesolutions@gmail.com">Email: eduxellencesolutions@gmail.com</a>
@@ -1005,6 +1012,512 @@
 </footer>
 
 <script>
+/* ═══════════ i18n: TRANSLATIONS ═══════════ */
+const translations = {
+  en: {
+    page_title: "Eduxellence Solutions | Research, Data & Digital Services",
+    nav_services: "Services ▾",
+    nav_services_stats: "Statistical Analysis",
+    nav_services_experts: "Expert Services",
+    nav_services_results: "School Management",
+    nav_services_clean: "Data Cleaning",
+    nav_payment: "Payment",
+    nav_faq: "FAQ",
+    nav_contact: "Contact",
+    nav_cta: "Free Consultation",
+    announce: "🎉 NEW! Our School Management System is now LIVE! results.eduxellence.org",
+    hero_badge: "Research · Data · Education · Digital",
+    hero_title: "Expert Services That Elevate Your Work",
+    hero_sub: "From research assistance and statistical analysis to digital marketing and high-ticket sales — professional support tailored to your needs and budget.",
+    hero_cta_services: "Explore Services ↓",
+    hero_cta_whatsapp: "💬 WhatsApp Me",
+    hero_cta_results: "📊 Try Results Portal →",
+    trust_1: "6+ Years Teaching & Research Experience",
+    trust_2: "4 Service Platforms Under One Roof",
+    trust_3: "SPSS · EViews · Excel · Python · R Certified Tools",
+    trust_4: "Services from $50",
+    trust_5: "48-Hour Turnaround (Most Packages)",
+    services_label: "Our Platforms",
+    services_title: "Service Domains",
+    services_sub: "Explore our suite of professional data and education platforms — from free tools to enterprise solutions.",
+    stats_title: "Statistical Analysis",
+    stats_sub: "Run 12 professional statistical tests directly in your browser",
+    stats_badge: "Free + Pay-per-use",
+    stats_desc: "Upload your dataset and run professional statistical tests — Chi-Square, T-Test, ANOVA, Correlation, Linear/Logistic Regression, PCA, Factor Analysis, ARIMA, and more. Get publication-ready charts, APA-formatted tables, assumption checks, and plain-English interpretation — instantly.",
+    stats_f1: "Chi-Square, T-Test, ANOVA",
+    stats_f2: "Correlation & Linear Regression",
+    stats_f3: "Logistic Regression & PCA",
+    stats_f4: "Factor Analysis & ARIMA",
+    stats_f5: "Mann-Whitney & Kruskal-Wallis",
+    stats_f6: "APA citation + interpretation",
+    stats_cta: "📊 Open Statistical Analysis →",
+    experts_title: "Expert Services",
+    experts_sub: "Connect with verified data analysts, researchers, and software development experts",
+    experts_badge: "Expert Services",
+    experts_desc: "From descriptive analytics to predictive modeling — we help you transform raw data into actionable insights. Our team handles survey analysis, econometric modeling, time series forecasting, data visualization, and full research data analysis using SPSS, EViews, R, and Python.",
+    experts_f1: "Descriptive & Statistical Analysis",
+    experts_f2: "Time Series & Forecasting",
+    experts_f3: "Econometric Modeling",
+    experts_f4: "Survey Data Analysis",
+    experts_f5: "Data Visualization & Dashboards",
+    experts_f6: "Predictive Analytics",
+    experts_cta: "👥 Explore Expert Services →",
+    results_label: "Live Platform",
+    results_title: "School Management System",
+    results_sub: "A complete solution for schools, universities, and training centres to manage students, classes, scores, and reports.",
+    results_f1_h: "Student Management",
+    results_f1_p: "Add, import, and manage student profiles with ease.",
+    results_f2_h: "Class & Subject Setup",
+    results_f2_p: "Create classes, assign subjects, and set up grading templates.",
+    results_f3_h: "Score Entry & Auto-Save",
+    results_f3_p: "Enter scores that auto-save as you type. No save button needed.",
+    results_f4_h: "Report Generation",
+    results_f4_p: "Generate broadsheets, result cards, and class summaries instantly.",
+    results_cta: "🚀 Launch Results Portal →",
+    clean_title: "Data Cleaning",
+    clean_sub: "Clean messy CSV/Excel files automatically in seconds",
+    clean_badge: "Free Forever",
+    clean_desc: "Upload a messy CSV or Excel file and download a perfectly cleaned version instantly. 11 automated cleaning stages handle duplicates, missing values, mixed date formats, currency symbols, inconsistent categories, and outliers — no installation or account required.",
+    clean_f1: "Whitespace stripping & null standardisation",
+    clean_f2: "Date & currency parsing",
+    clean_f3: "Duplicate removal & outlier flagging",
+    clean_f4: "Missing value imputation",
+    clean_f5: "Category standardisation",
+    clean_f6: "Column intelligence report",
+    clean_cta: "🧹 Open Data Cleaner →",
+    how_label: "The Process",
+    how_title: "How It Works",
+    how_sub: "Simple, transparent, and stress-free — from inquiry to delivery.",
+    how_1_h: "Choose Your Service",
+    how_1_p: "Browse our 4 service platforms and select the one that matches your scope and budget.",
+    how_2_h: "Reach Out",
+    how_2_p: "Contact via WhatsApp or email. We'll clarify scope and confirm your package within 24hrs.",
+    how_3_h: "Make Payment",
+    how_3_p: "Pay securely via Payoneer, Raenest, or bank transfer. We begin work upon confirmation.",
+    how_4_h: "Receive Deliverable",
+    how_4_p: "Your completed work is delivered on time. Revisions included in most packages.",
+    pay_label: "Payments",
+    pay_title: "Flexible Payment Options",
+    pay_sub: "Pay from anywhere in the world — securely and easily.",
+    pay_1_h: "Payoneer",
+    pay_1_p: "International clients can pay via Payoneer. A unique, secure payment link will be sent to you after confirming your package.",
+    pay_1_alert: "Please contact us via WhatsApp or email to receive your unique Payoneer payment link.",
+    pay_1_link: "Contact us for payment link →",
+    pay_2_h: "Raenest (Virtual USD/GBP)",
+    pay_2_p: "Direct transfer to a virtual account. After we confirm your service, we will provide a secure, one-time payment link or account details.",
+    pay_2_alert: "Please reach out to us directly to request a secure Raenest payment link for your project.",
+    pay_2_link: "Request payment link →",
+    pay_3_h: "WhatsApp to Confirm",
+    pay_3_p: "Message us first — we'll send you exact account details for your preferred payment method.",
+    pay_3_link: "Chat Now →",
+    pay_4_h: "Email Invoice",
+    pay_4_p: "Request a formal invoice via email for institutional or NGO payments.",
+    pay_4_link: "Request Invoice →",
+    pay_note: "💡 How to pay: Reach out on WhatsApp or email first → confirm your service package → we will email you a unique, secure payment link (not a permanent one) → click the link to pay via card or bank transfer → work begins within 24 hours of payment confirmation. A 50% deposit is required for packages above $200.",
+    test_label: "Social Proof",
+    test_title: "What Clients Say",
+    test_sub: "Real results for real people — students, researchers, and businesses.",
+    test_1_quote: "\"Thank you Eduxellence for your quick work. I really appreciate your professionalism, speed, and attention to detail.\"",
+    test_role_client: "Satisfied Client",
+    test_2_quote: "\"Eduxellence delivered exceptional work — rigorous, well-structured, and thoroughly researched. Communication was excellent throughout, and the final manuscript exceeded my expectations.\"",
+    test_role_5: "5/5 Rating",
+    test_3_quote: "\"Eduxellence delivered on what I asked for and was able to identify my need. I would recommend Eduxellence for your project needs.\"",
+    faq_label: "Questions",
+    faq_title: "Frequently Asked",
+    faq_1_q: "How do I get started?",
+    faq_1_a: "Simply reach out via WhatsApp (+234 813 598 0311) or email (eduxellencesolutions@gmail.com), describe your project, and we'll recommend the right package and confirm next steps within 24 hours.",
+    faq_2_q: "Do you offer revisions?",
+    faq_2_a: "Yes. Every package includes at least one revision round. Standard and Premium packages include 2 rounds, and Elite packages come with unlimited revisions to ensure you are completely satisfied.",
+    faq_3_q: "How long does delivery take?",
+    faq_3_a: "Most basic packages are delivered within 48 hours. Standard packages take 3–5 business days. Premium and Elite packages are scoped on a project-by-project basis. Rush delivery is available on request for an additional fee.",
+    faq_4_q: "Is my work kept confidential?",
+    faq_4_a: "Absolutely. All client work is strictly confidential. We do not share, publish, or repurpose your documents in any way. A Non-Disclosure Agreement (NDA) is available on request for sensitive projects.",
+    faq_5_q: "Can I pay in Nigerian Naira?",
+    faq_5_a: "Yes! Local clients can pay via bank transfer in NGN at the current exchange rate. International clients are recommended to use Payoneer or Raenest. Message us on WhatsApp for account details.",
+    faq_6_q: "Do you work with NGOs and institutions?",
+    faq_6_a: "Yes. We work with NGOs, academic institutions, businesses, and government agencies. Formal invoices and MoUs are available. Contact us for customised institutional pricing.",
+    faq_7_q: "Is the Results Portal free?",
+    faq_7_a: "Yes! The Results Portal at results.eduxellence.org is completely free to start. Sign up and start managing your school today.",
+    faq_8_q: "What are the free tools available?",
+    faq_8_a: "Eduxellence offers two free tools: stats.eduxellence.org for statistical analysis (descriptive statistics free, advanced tests use credits) and clean.eduxellence.org for automated data cleaning (completely free forever).",
+    contact_label: "Get In Touch",
+    contact_title: "Contact & Support",
+    contact_sub: "Need help or have a question? Contact our support team for assistance, enquiries or feedback.",
+    contact_phone_label: "Phone Support",
+    contact_wa_label: "WhatsApp",
+    contact_email_label: "Email",
+    contact_live_label: "Live Platform",
+    contact_location: "📍 Abuja, Nigeria · Available globally (remote)",
+    consult_title: "Book a Free Consultation",
+    consult_sub: "Tell us about your project and we'll get back to you within 24 hours.",
+    consult_name_ph: "Your full name",
+    consult_email_ph: "Your email address",
+    consult_service_ph: "Select a service",
+    consult_opt_stats: "Statistical Analysis (stats.eduxellence.org)",
+    consult_opt_experts: "Expert Services (experts.eduxellence.org)",
+    consult_opt_results: "School Management (results.eduxellence.org)",
+    consult_opt_clean: "Data Cleaning (clean.eduxellence.org)",
+    consult_msg_ph: "Briefly describe your project or what you need help with...",
+    consult_submit: "Send Enquiry via WhatsApp →",
+    consult_alert_name: "Please enter your name and select a service.",
+    footer_copyright: "© 2025 Eduxellence Solutions Bright Horizon. All rights reserved. · Abuja, Nigeria · eduxellencesolutions@gmail.com · 📊 results.eduxellence.org",
+    footer_terms: "Terms of Service",
+    footer_privacy: "Privacy Policy",
+    footer_refund: "Refund Policy",
+    footer_credit: "Designed and Developed by Eduxellence Solutions Bright Horizon Ltd."
+  },
+  fr: {
+    page_title: "Eduxellence Solutions | Recherche, Données et Services Numériques",
+    nav_services: "Services ▾",
+    nav_services_stats: "Analyse Statistique",
+    nav_services_experts: "Services Experts",
+    nav_services_results: "Gestion Scolaire",
+    nav_services_clean: "Nettoyage de Données",
+    nav_payment: "Paiement",
+    nav_faq: "FAQ",
+    nav_contact: "Contact",
+    nav_cta: "Consultation Gratuite",
+    announce: "🎉 NOUVEAU ! Notre Système de Gestion Scolaire est maintenant EN LIGNE ! results.eduxellence.org",
+    hero_badge: "Recherche · Données · Éducation · Numérique",
+    hero_title: "Des Services Experts Qui Élèvent Votre Travail",
+    hero_sub: "De l'assistance à la recherche et l'analyse statistique au marketing numérique et aux ventes à forte valeur — un soutien professionnel adapté à vos besoins et à votre budget.",
+    hero_cta_services: "Explorer les Services ↓",
+    hero_cta_whatsapp: "💬 WhatsApp Moi",
+    hero_cta_results: "📊 Essayer le Portail Résultats →",
+    trust_1: "6+ Ans d'Expérience en Enseignement et Recherche",
+    trust_2: "4 Plateformes de Services Sous Un Même Toit",
+    trust_3: "Outils Certifiés SPSS · EViews · Excel · Python · R",
+    trust_4: "Services à partir de 50 $",
+    trust_5: "Livraison en 48 Heures (La Plupart des Forfaits)",
+    services_label: "Nos Plateformes",
+    services_title: "Domaines de Services",
+    services_sub: "Explorez notre suite de plateformes professionnelles de données et d'éducation — des outils gratuits aux solutions d'entreprise.",
+    stats_title: "Analyse Statistique",
+    stats_sub: "Exécutez 12 tests statistiques professionnels directement dans votre navigateur",
+    stats_badge: "Gratuit + Paiement à l'Usage",
+    stats_desc: "Téléchargez votre jeu de données et exécutez des tests statistiques professionnels — Khi-deux, Test T, ANOVA, Corrélation, Régression Linéaire/Logistique, ACP, Analyse Factorielle, ARIMA, et plus. Obtenez des graphiques prêts à publier, des tableaux au format APA, des vérifications d'hypothèses et une interprétation en langage clair — instantanément.",
+    stats_f1: "Khi-deux, Test T, ANOVA",
+    stats_f2: "Corrélation et Régression Linéaire",
+    stats_f3: "Régression Logistique et ACP",
+    stats_f4: "Analyse Factorielle et ARIMA",
+    stats_f5: "Mann-Whitney et Kruskal-Wallis",
+    stats_f6: "Citation APA + interprétation",
+    stats_cta: "📊 Ouvrir l'Analyse Statistique →",
+    experts_title: "Services Experts",
+    experts_sub: "Connectez-vous avec des analystes de données, chercheurs et experts en développement logiciel vérifiés",
+    experts_badge: "Services Experts",
+    experts_desc: "De l'analyse descriptive à la modélisation prédictive — nous vous aidons à transformer les données brutes en informations exploitables. Notre équipe gère l'analyse d'enquêtes, la modélisation économétrique, la prévision de séries temporelles, la visualisation de données et l'analyse complète de données de recherche avec SPSS, EViews, R et Python.",
+    experts_f1: "Analyse Descriptive et Statistique",
+    experts_f2: "Séries Temporelles et Prévision",
+    experts_f3: "Modélisation Économétrique",
+    experts_f4: "Analyse de Données d'Enquête",
+    experts_f5: "Visualisation de Données et Tableaux de Bord",
+    experts_f6: "Analyse Prédictive",
+    experts_cta: "👥 Explorer les Services Experts →",
+    results_label: "Plateforme en Direct",
+    results_title: "Système de Gestion Scolaire",
+    results_sub: "Une solution complète pour les écoles, universités et centres de formation pour gérer les étudiants, classes, notes et rapports.",
+    results_f1_h: "Gestion des Étudiants",
+    results_f1_p: "Ajoutez, importez et gérez facilement les profils des étudiants.",
+    results_f2_h: "Configuration des Classes et Matières",
+    results_f2_p: "Créez des classes, attribuez des matières et configurez des modèles de notation.",
+    results_f3_h: "Saisie des Notes et Sauvegarde Automatique",
+    results_f3_p: "Saisissez des notes qui se sauvegardent automatiquement pendant la frappe. Aucun bouton de sauvegarde nécessaire.",
+    results_f4_h: "Génération de Rapports",
+    results_f4_p: "Générez instantanément des tableaux récapitulatifs, des cartes de résultats et des résumés de classe.",
+    results_cta: "🚀 Lancer le Portail Résultats →",
+    clean_title: "Nettoyage de Données",
+    clean_sub: "Nettoyez automatiquement les fichiers CSV/Excel désordonnés en quelques secondes",
+    clean_badge: "Gratuit pour Toujours",
+    clean_desc: "Téléchargez un fichier CSV ou Excel désordonné et téléchargez instantanément une version parfaitement nettoyée. 11 étapes de nettoyage automatisées traitent les doublons, les valeurs manquantes, les formats de date mixtes, les symboles monétaires, les catégories incohérentes et les valeurs aberrantes — aucune installation ni compte requis.",
+    clean_f1: "Suppression des espaces et normalisation des valeurs nulles",
+    clean_f2: "Analyse des dates et devises",
+    clean_f3: "Suppression des doublons et signalement des valeurs aberrantes",
+    clean_f4: "Imputation des valeurs manquantes",
+    clean_f5: "Normalisation des catégories",
+    clean_f6: "Rapport d'intelligence des colonnes",
+    clean_cta: "🧹 Ouvrir le Nettoyeur de Données →",
+    how_label: "Le Processus",
+    how_title: "Comment Ça Marche",
+    how_sub: "Simple, transparent et sans stress — de la demande à la livraison.",
+    how_1_h: "Choisissez Votre Service",
+    how_1_p: "Parcourez nos 4 plateformes de services et sélectionnez celle qui correspond à votre portée et votre budget.",
+    how_2_h: "Contactez-Nous",
+    how_2_p: "Contactez-nous via WhatsApp ou email. Nous clarifierons la portée et confirmerons votre forfait sous 24 heures.",
+    how_3_h: "Effectuez le Paiement",
+    how_3_p: "Payez en toute sécurité via Payoneer, Raenest ou virement bancaire. Nous commençons le travail dès confirmation.",
+    how_4_h: "Recevez la Livraison",
+    how_4_p: "Votre travail terminé est livré à temps. Révisions incluses dans la plupart des forfaits.",
+    pay_label: "Paiements",
+    pay_title: "Options de Paiement Flexibles",
+    pay_sub: "Payez depuis n'importe où dans le monde — en toute sécurité et facilement.",
+    pay_1_h: "Payoneer",
+    pay_1_p: "Les clients internationaux peuvent payer via Payoneer. Un lien de paiement unique et sécurisé vous sera envoyé après confirmation de votre forfait.",
+    pay_1_alert: "Veuillez nous contacter via WhatsApp ou email pour recevoir votre lien de paiement Payoneer unique.",
+    pay_1_link: "Contactez-nous pour le lien de paiement →",
+    pay_2_h: "Raenest (USD/GBP Virtuel)",
+    pay_2_p: "Transfert direct vers un compte virtuel. Après confirmation de votre service, nous vous fournirons un lien de paiement sécurisé à usage unique ou les détails du compte.",
+    pay_2_alert: "Veuillez nous contacter directement pour demander un lien de paiement Raenest sécurisé pour votre projet.",
+    pay_2_link: "Demander le lien de paiement →",
+    pay_3_h: "WhatsApp pour Confirmer",
+    pay_3_p: "Écrivez-nous d'abord — nous vous enverrons les détails exacts du compte pour votre méthode de paiement préférée.",
+    pay_3_link: "Discuter Maintenant →",
+    pay_4_h: "Facture par Email",
+    pay_4_p: "Demandez une facture formelle par email pour les paiements institutionnels ou ONG.",
+    pay_4_link: "Demander une Facture →",
+    pay_note: "💡 Comment payer : Contactez-nous d'abord sur WhatsApp ou par email → confirmez votre forfait de service → nous vous enverrons par email un lien de paiement unique et sécurisé (pas un lien permanent) → cliquez sur le lien pour payer par carte ou virement bancaire → le travail commence dans les 24 heures suivant la confirmation du paiement. Un acompte de 50 % est requis pour les forfaits supérieurs à 200 $.",
+    test_label: "Preuve Sociale",
+    test_title: "Ce Que Disent les Clients",
+    test_sub: "Des résultats réels pour de vraies personnes — étudiants, chercheurs et entreprises.",
+    test_1_quote: "« Merci Eduxellence pour votre travail rapide. J'apprécie vraiment votre professionnalisme, votre rapidité et votre souci du détail. »",
+    test_role_client: "Client Satisfait",
+    test_2_quote: "« Eduxellence a livré un travail exceptionnel — rigoureux, bien structuré et minutieusement recherché. La communication a été excellente tout au long, et le manuscrit final a dépassé mes attentes. »",
+    test_role_5: "Note 5/5",
+    test_3_quote: "« Eduxellence a livré ce que j'ai demandé et a su identifier mon besoin. Je recommanderais Eduxellence pour vos besoins de projet. »",
+    faq_label: "Questions",
+    faq_title: "Questions Fréquentes",
+    faq_1_q: "Comment démarrer ?",
+    faq_1_a: "Contactez-nous simplement via WhatsApp (+234 813 598 0311) ou email (eduxellencesolutions@gmail.com), décrivez votre projet, et nous vous recommanderons le bon forfait et confirmerons les prochaines étapes sous 24 heures.",
+    faq_2_q: "Offrez-vous des révisions ?",
+    faq_2_a: "Oui. Chaque forfait comprend au moins un cycle de révision. Les forfaits Standard et Premium incluent 2 cycles, et les forfaits Elite offrent des révisions illimitées pour garantir votre entière satisfaction.",
+    faq_3_q: "Combien de temps prend la livraison ?",
+    faq_3_a: "La plupart des forfaits de base sont livrés sous 48 heures. Les forfaits Standard prennent 3 à 5 jours ouvrables. Les forfaits Premium et Elite sont définis au cas par cas. La livraison express est disponible sur demande moyennant un supplément.",
+    faq_4_q: "Mon travail est-il confidentiel ?",
+    faq_4_a: "Absolument. Tout le travail des clients est strictement confidentiel. Nous ne partageons, publions ou réutilisons vos documents d'aucune manière. Un Accord de Non-Divulgation (NDA) est disponible sur demande pour les projets sensibles.",
+    faq_5_q: "Puis-je payer en Naira nigérian ?",
+    faq_5_a: "Oui ! Les clients locaux peuvent payer par virement bancaire en NGN au taux de change actuel. Les clients internationaux sont invités à utiliser Payoneer ou Raenest. Écrivez-nous sur WhatsApp pour les détails du compte.",
+    faq_6_q: "Travaillez-vous avec des ONG et institutions ?",
+    faq_6_a: "Oui. Nous travaillons avec des ONG, des institutions académiques, des entreprises et des agences gouvernementales. Des factures formelles et des protocoles d'accord sont disponibles. Contactez-nous pour une tarification institutionnelle personnalisée.",
+    faq_7_q: "Le Portail Résultats est-il gratuit ?",
+    faq_7_a: "Oui ! Le Portail Résultats sur results.eduxellence.org est entièrement gratuit pour commencer. Inscrivez-vous et commencez à gérer votre école dès aujourd'hui.",
+    faq_8_q: "Quels sont les outils gratuits disponibles ?",
+    faq_8_a: "Eduxellence propose deux outils gratuits : stats.eduxellence.org pour l'analyse statistique (statistiques descriptives gratuites, tests avancés utilisent des crédits) et clean.eduxellence.org pour le nettoyage automatisé des données (entièrement gratuit pour toujours).",
+    contact_label: "Entrer en Contact",
+    contact_title: "Contact et Support",
+    contact_sub: "Besoin d'aide ou avez une question ? Contactez notre équipe de support pour assistance, demandes ou commentaires.",
+    contact_phone_label: "Support Téléphonique",
+    contact_wa_label: "WhatsApp",
+    contact_email_label: "Email",
+    contact_live_label: "Plateforme en Direct",
+    contact_location: "📍 Abuja, Nigeria · Disponible mondialement (à distance)",
+    consult_title: "Réservez une Consultation Gratuite",
+    consult_sub: "Parlez-nous de votre projet et nous vous répondrons sous 24 heures.",
+    consult_name_ph: "Votre nom complet",
+    consult_email_ph: "Votre adresse email",
+    consult_service_ph: "Sélectionnez un service",
+    consult_opt_stats: "Analyse Statistique (stats.eduxellence.org)",
+    consult_opt_experts: "Services Experts (experts.eduxellence.org)",
+    consult_opt_results: "Gestion Scolaire (results.eduxellence.org)",
+    consult_opt_clean: "Nettoyage de Données (clean.eduxellence.org)",
+    consult_msg_ph: "Décrivez brièvement votre projet ou ce dont vous avez besoin...",
+    consult_submit: "Envoyer la Demande via WhatsApp →",
+    consult_alert_name: "Veuillez entrer votre nom et sélectionner un service.",
+    footer_copyright: "© 2025 Eduxellence Solutions Bright Horizon. Tous droits réservés. · Abuja, Nigeria · eduxellencesolutions@gmail.com · 📊 results.eduxellence.org",
+    footer_terms: "Conditions de Service",
+    footer_privacy: "Politique de Confidentialité",
+    footer_refund: "Politique de Remboursement",
+    footer_credit: "Conçu et Développé par Eduxellence Solutions Bright Horizon Ltd."
+  },
+  es: {
+    page_title: "Eduxellence Solutions | Investigación, Datos y Servicios Digitales",
+    nav_services: "Servicios ▾",
+    nav_services_stats: "Análisis Estadístico",
+    nav_services_experts: "Servicios Expertos",
+    nav_services_results: "Gestión Escolar",
+    nav_services_clean: "Limpieza de Datos",
+    nav_payment: "Pago",
+    nav_faq: "Preguntas",
+    nav_contact: "Contacto",
+    nav_cta: "Consulta Gratuita",
+    announce: "🎉 ¡NUEVO! ¡Nuestro Sistema de Gestión Escolar está ahora EN VIVO! results.eduxellence.org",
+    hero_badge: "Investigación · Datos · Educación · Digital",
+    hero_title: "Servicios Expertos Que Elevan Tu Trabajo",
+    hero_sub: "Desde asistencia en investigación y análisis estadístico hasta marketing digital y ventas de alto valor — soporte profesional adaptado a tus necesidades y presupuesto.",
+    hero_cta_services: "Explorar Servicios ↓",
+    hero_cta_whatsapp: "💬 WhatsApp",
+    hero_cta_results: "📊 Probar Portal de Resultados →",
+    trust_1: "6+ Años de Experiencia en Enseñanza e Investigación",
+    trust_2: "4 Plataformas de Servicios Bajo Un Mismo Techo",
+    trust_3: "Herramientas Certificadas SPSS · EViews · Excel · Python · R",
+    trust_4: "Servicios desde $50",
+    trust_5: "Entrega en 48 Horas (La Mayoría de Paquetes)",
+    services_label: "Nuestras Plataformas",
+    services_title: "Dominios de Servicios",
+    services_sub: "Explora nuestra suite de plataformas profesionales de datos y educación — desde herramientas gratuitas hasta soluciones empresariales.",
+    stats_title: "Análisis Estadístico",
+    stats_sub: "Ejecuta 12 pruebas estadísticas profesionales directamente en tu navegador",
+    stats_badge: "Gratis + Pago por Uso",
+    stats_desc: "Sube tu conjunto de datos y ejecuta pruebas estadísticas profesionales — Chi-cuadrado, Prueba T, ANOVA, Correlación, Regresión Lineal/Logística, ACP, Análisis Factorial, ARIMA y más. Obtén gráficos listos para publicar, tablas en formato APA, verificación de supuestos e interpretación en lenguaje claro — al instante.",
+    stats_f1: "Chi-cuadrado, Prueba T, ANOVA",
+    stats_f2: "Correlación y Regresión Lineal",
+    stats_f3: "Regresión Logística y ACP",
+    stats_f4: "Análisis Factorial y ARIMA",
+    stats_f5: "Mann-Whitney y Kruskal-Wallis",
+    stats_f6: "Cita APA + interpretación",
+    stats_cta: "📊 Abrir Análisis Estadístico →",
+    experts_title: "Servicios Expertos",
+    experts_sub: "Conéctate con analistas de datos, investigadores y expertos en desarrollo de software verificados",
+    experts_badge: "Servicios Expertos",
+    experts_desc: "Desde análisis descriptivo hasta modelado predictivo — te ayudamos a transformar datos brutos en información procesable. Nuestro equipo maneja análisis de encuestas, modelado econométrico, pronóstico de series temporales, visualización de datos y análisis completo de datos de investigación usando SPSS, EViews, R y Python.",
+    experts_f1: "Análisis Descriptivo y Estadístico",
+    experts_f2: "Series Temporales y Pronóstico",
+    experts_f3: "Modelado Econométrico",
+    experts_f4: "Análisis de Datos de Encuestas",
+    experts_f5: "Visualización de Datos y Paneles",
+    experts_f6: "Análisis Predictivo",
+    experts_cta: "👥 Explorar Servicios Expertos →",
+    results_label: "Plataforma en Vivo",
+    results_title: "Sistema de Gestión Escolar",
+    results_sub: "Una solución completa para escuelas, universidades y centros de formación para gestionar estudiantes, clases, calificaciones e informes.",
+    results_f1_h: "Gestión de Estudiantes",
+    results_f1_p: "Agrega, importa y gestiona perfiles de estudiantes con facilidad.",
+    results_f2_h: "Configuración de Clases y Materias",
+    results_f2_p: "Crea clases, asigna materias y configura plantillas de calificación.",
+    results_f3_h: "Entrada de Calificaciones y Guardado Automático",
+    results_f3_p: "Ingresa calificaciones que se guardan automáticamente mientras escribes. No se necesita botón de guardar.",
+    results_f4_h: "Generación de Informes",
+    results_f4_p: "Genera instantáneamente hojas de cálculo, tarjetas de resultados y resúmenes de clase.",
+    results_cta: "🚀 Lanzar Portal de Resultados →",
+    clean_title: "Limpieza de Datos",
+    clean_sub: "Limpia automáticamente archivos CSV/Excel desordenados en segundos",
+    clean_badge: "Gratis para Siempre",
+    clean_desc: "Sube un archivo CSV o Excel desordenado y descarga instantáneamente una versión perfectamente limpia. 11 etapas de limpieza automatizadas manejan duplicados, valores faltantes, formatos de fecha mixtos, símbolos de moneda, categorías inconsistentes y valores atípicos — sin instalación ni cuenta requerida.",
+    clean_f1: "Eliminación de espacios y estandarización de nulos",
+    clean_f2: "Análisis de fechas y monedas",
+    clean_f3: "Eliminación de duplicados y marcado de valores atípicos",
+    clean_f4: "Imputación de valores faltantes",
+    clean_f5: "Estandarización de categorías",
+    clean_f6: "Informe de inteligencia de columnas",
+    clean_cta: "🧹 Abrir Limpiador de Datos →",
+    how_label: "El Proceso",
+    how_title: "Cómo Funciona",
+    how_sub: "Simple, transparente y sin estrés — desde la consulta hasta la entrega.",
+    how_1_h: "Elige Tu Servicio",
+    how_1_p: "Explora nuestras 4 plataformas de servicios y selecciona la que coincida con tu alcance y presupuesto.",
+    how_2_h: "Contáctanos",
+    how_2_p: "Contacta por WhatsApp o email. Aclararemos el alcance y confirmaremos tu paquete en 24 horas.",
+    how_3_h: "Realiza el Pago",
+    how_3_p: "Paga de forma segura vía Payoneer, Raenest o transferencia bancaria. Comenzamos el trabajo tras la confirmación.",
+    how_4_h: "Recibe la Entrega",
+    how_4_p: "Tu trabajo completado se entrega a tiempo. Revisiones incluidas en la mayoría de paquetes.",
+    pay_label: "Pagos",
+    pay_title: "Opciones de Pago Flexibles",
+    pay_sub: "Paga desde cualquier lugar del mundo — de forma segura y sencilla.",
+    pay_1_h: "Payoneer",
+    pay_1_p: "Los clientes internacionales pueden pagar vía Payoneer. Se te enviará un enlace de pago único y seguro tras confirmar tu paquete.",
+    pay_1_alert: "Por favor contáctanos vía WhatsApp o email para recibir tu enlace de pago Payoneer único.",
+    pay_1_link: "Contáctanos para el enlace de pago →",
+    pay_2_h: "Raenest (USD/GBP Virtual)",
+    pay_2_p: "Transferencia directa a una cuenta virtual. Tras confirmar tu servicio, te proporcionaremos un enlace de pago seguro de un solo uso o los datos de la cuenta.",
+    pay_2_alert: "Por favor contáctanos directamente para solicitar un enlace de pago Raenest seguro para tu proyecto.",
+    pay_2_link: "Solicitar enlace de pago →",
+    pay_3_h: "WhatsApp para Confirmar",
+    pay_3_p: "Escríbenos primero — te enviaremos los datos exactos de la cuenta para tu método de pago preferido.",
+    pay_3_link: "Chatear Ahora →",
+    pay_4_h: "Factura por Email",
+    pay_4_p: "Solicita una factura formal por email para pagos institucionales o de ONG.",
+    pay_4_link: "Solicitar Factura →",
+    pay_note: "💡 Cómo pagar: Contáctanos primero por WhatsApp o email → confirma tu paquete de servicio → te enviaremos por email un enlace de pago único y seguro (no un enlace permanente) → haz clic en el enlace para pagar con tarjeta o transferencia bancaria → el trabajo comienza dentro de las 24 horas posteriores a la confirmación del pago. Se requiere un depósito del 50% para paquetes superiores a $200.",
+    test_label: "Prueba Social",
+    test_title: "Lo Que Dicen los Clientes",
+    test_sub: "Resultados reales para personas reales — estudiantes, investigadores y empresas.",
+    test_1_quote: "\"Gracias Eduxellence por tu trabajo rápido. Realmente aprecio tu profesionalismo, rapidez y atención al detalle.\"",
+    test_role_client: "Cliente Satisfecho",
+    test_2_quote: "\"Eduxellence entregó un trabajo excepcional — riguroso, bien estructurado y minuciosamente investigado. La comunicación fue excelente en todo momento, y el manuscrito final superó mis expectativas.\"",
+    test_role_5: "Calificación 5/5",
+    test_3_quote: "\"Eduxellence cumplió con lo que pedí y supo identificar mi necesidad. Recomendaría Eduxellence para tus necesidades de proyecto.\"",
+    faq_label: "Preguntas",
+    faq_title: "Preguntas Frecuentes",
+    faq_1_q: "¿Cómo empiezo?",
+    faq_1_a: "Simplemente contáctanos vía WhatsApp (+234 813 598 0311) o email (eduxellencesolutions@gmail.com), describe tu proyecto, y te recomendaremos el paquete adecuado y confirmaremos los próximos pasos en 24 horas.",
+    faq_2_q: "¿Ofrecen revisiones?",
+    faq_2_a: "Sí. Cada paquete incluye al menos una ronda de revisión. Los paquetes Estándar y Premium incluyen 2 rondas, y los paquetes Elite vienen con revisiones ilimitadas para garantizar tu completa satisfacción.",
+    faq_3_q: "¿Cuánto tarda la entrega?",
+    faq_3_a: "La mayoría de los paquetes básicos se entregan en 48 horas. Los paquetes Estándar tardan de 3 a 5 días hábiles. Los paquetes Premium y Elite se definen caso por caso. La entrega urgente está disponible bajo pedido por un cargo adicional.",
+    faq_4_q: "¿Mi trabajo se mantiene confidencial?",
+    faq_4_a: "Absolutamente. Todo el trabajo de los clientes es estrictamente confidencial. No compartimos, publicamos ni reutilizamos tus documentos de ninguna manera. Un Acuerdo de Confidencialidad (NDA) está disponible bajo pedido para proyectos sensibles.",
+    faq_5_q: "¿Puedo pagar en Naira nigeriano?",
+    faq_5_a: "¡Sí! Los clientes locales pueden pagar por transferencia bancaria en NGN al tipo de cambio actual. Se recomienda a los clientes internacionales usar Payoneer o Raenest. Escríbenos por WhatsApp para los datos de la cuenta.",
+    faq_6_q: "¿Trabajan con ONG e instituciones?",
+    faq_6_a: "Sí. Trabajamos con ONG, instituciones académicas, empresas y agencias gubernamentales. Hay facturas formales y MoUs disponibles. Contáctanos para precios institucionales personalizados.",
+    faq_7_q: "¿El Portal de Resultados es gratis?",
+    faq_7_a: "¡Sí! El Portal de Resultados en results.eduxellence.org es completamente gratis para empezar. Regístrate y comienza a gestionar tu escuela hoy.",
+    faq_8_q: "¿Cuáles son las herramientas gratuitas disponibles?",
+    faq_8_a: "Eduxellence ofrece dos herramientas gratuitas: stats.eduxellence.org para análisis estadístico (estadísticas descriptivas gratis, pruebas avanzadas usan créditos) y clean.eduxellence.org para limpieza automatizada de datos (completamente gratis para siempre).",
+    contact_label: "Ponte en Contacto",
+    contact_title: "Contacto y Soporte",
+    contact_sub: "¿Necesitas ayuda o tienes una pregunta? Contacta a nuestro equipo de soporte para asistencia, consultas o comentarios.",
+    contact_phone_label: "Soporte Telefónico",
+    contact_wa_label: "WhatsApp",
+    contact_email_label: "Email",
+    contact_live_label: "Plataforma en Vivo",
+    contact_location: "📍 Abuja, Nigeria · Disponible globalmente (remoto)",
+    consult_title: "Reserva una Consulta Gratuita",
+    consult_sub: "Cuéntanos sobre tu proyecto y te responderemos en 24 horas.",
+    consult_name_ph: "Tu nombre completo",
+    consult_email_ph: "Tu dirección de email",
+    consult_service_ph: "Selecciona un servicio",
+    consult_opt_stats: "Análisis Estadístico (stats.eduxellence.org)",
+    consult_opt_experts: "Servicios Expertos (experts.eduxellence.org)",
+    consult_opt_results: "Gestión Escolar (results.eduxellence.org)",
+    consult_opt_clean: "Limpieza de Datos (clean.eduxellence.org)",
+    consult_msg_ph: "Describe brevemente tu proyecto o en qué necesitas ayuda...",
+    consult_submit: "Enviar Consulta vía WhatsApp →",
+    consult_alert_name: "Por favor ingresa tu nombre y selecciona un servicio.",
+    footer_copyright: "© 2025 Eduxellence Solutions Bright Horizon. Todos los derechos reservados. · Abuja, Nigeria · eduxellencesolutions@gmail.com · 📊 results.eduxellence.org",
+    footer_terms: "Términos de Servicio",
+    footer_privacy: "Política de Privacidad",
+    footer_refund: "Política de Reembolso",
+    footer_credit: "Diseñado y Desarrollado por Eduxellence Solutions Bright Horizon Ltd."
+  }
+};
+
+/* ═══════════ i18n: HELPERS ═══════════ */
+let activeLang = 'en';
+
+function t(key) {
+  return translations[activeLang]?.[key] || translations.en[key] || key;
+}
+
+function applyTranslations(lang) {
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    const text = translations[lang]?.[key];
+    if (text) el.textContent = text;
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder');
+    const text = translations[lang]?.[key];
+    if (text) el.placeholder = text;
+  });
+  if (translations[lang]?.page_title) document.title = translations[lang].page_title;
+}
+
+function setSiteLanguage(lang) {
+  if (!translations[lang]) lang = 'en';
+  activeLang = lang;
+  localStorage.setItem('edux_lang', lang);
+  document.documentElement.lang = lang;
+  applyTranslations(lang);
+  const switcher = document.getElementById('lang-switcher');
+  if (switcher) switcher.value = lang;
+}
+
+function initLanguage() {
+  const saved = localStorage.getItem('edux_lang');
+  if (saved && translations[saved]) {
+    activeLang = saved;
+  } else {
+    const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    activeLang = translations[nav] ? nav : 'en';
+  }
+  document.documentElement.lang = activeLang;
+  applyTranslations(activeLang);
+  const switcher = document.getElementById('lang-switcher');
+  if (switcher) switcher.value = activeLang;
+}
+
+/* ═══════════ UI FUNCTIONS ═══════════ */
 function toggleFaq(btn) {
   const answer = btn.nextElementSibling;
   const isOpen = answer.classList.contains('open');
@@ -1030,7 +1543,7 @@ function submitConsult() {
   const service = document.getElementById('cf-service').value;
   const msg = document.getElementById('cf-msg').value.trim();
   if (!name || !service) {
-    alert('Please enter your name and select a service.');
+    alert(t('consult_alert_name'));
     return;
   }
   const text = `Hello! I'd like to book a free consultation.
@@ -1050,6 +1563,8 @@ document.addEventListener('click', function(e) {
     dropdown.classList.remove('open');
   }
 });
+
+initLanguage();
 </script>
 </body>
 </html>
